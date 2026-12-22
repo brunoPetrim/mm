@@ -377,5 +377,269 @@ module.exports = [
       { t: "Infobae — El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá la reelección de Milei", u: "https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/" },
       { t: "El Cronista — Reforma electoral: Myriam Bregman apuntó contra Javier Milei y lo desafió a un debate", u: "https://www.cronista.com/economia-politica/reforma-electoral-myriam-bregman-apunto-contra-javier-milei-y-lo-desafio-a-un-debate-si-no-estas-asustadito/" }
     ]
+  },
+  {
+    year: 2026,
+    date: "28 de noviembre de 2026",
+    sort: "2026-11-28",
+    cat: "prensa",
+    title: "Milei difundió como “demoledora” una encuesta falsa contra el periodismo, firmada por una consultora que no existe",
+    body: "El Presidente retuiteó un gráfico titulado “¿Cómo ve la gente al periodismo argentino?”, con una nube de palabras en la que se destacaban “mentiroso”, “manipulador” y “vendido”, y lo acompañó con la palabra “Demoledor”. Se atribuía a “Opina Consultora”, que no existe ni figura en el registro de encuestadoras de la Cámara Nacional Electoral, según Chequeado. La firma de nombre parecido, Opina Argentina, aclaró que no hizo ni difundió el estudio. Marcos Galperin y Eduardo Feinmann también lo compartieron y después borraron sus publicaciones.",
+    flag: "La imagen circulaba desde octubre y se viralizó el 28 de noviembre. La fecha es la de la viralización: las notas no precisan el momento exacto del retuit. No encontramos una rectificación de Milei.",
+    sources: [
+      {
+        t: "Chequeado — Es falsa esta encuesta a nombre de “Opina Consultora” que retuiteó el presidente Javier Milei",
+        u: "https://chequeado.com/ultimas-noticias/es-falsa-esta-encuesta-a-nombre-de-opina-consultora-que-retuiteo-el-presidente-javier-milei/"
+      },
+      {
+        t: "Perfil — Milei y Galperin difundieron una encuesta falsa sobre el periodismo y una consultora se desligó",
+        u: "https://perfil.com/politica/milei-y-galperin-difundieron-una-encuesta-falsa-sobre-el-periodismo-y-una-consultora-se-desligo-aSjXV8X2dqpz"
+      },
+      {
+        t: "Perfil — Milei se sube a una encuesta “fantasma” que critica al periodismo",
+        u: "https://noticias.perfil.com/noticias/politica/milei-se-sube-a-una-encuesta-fantasma-que-critica-al-periodismo.phtml"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "6 de abril de 2026",
+    sort: "2026-04-06",
+    cat: "prensa",
+    title: "Tras la filtración sobre una red rusa, la Casa Rosada quitó credenciales a cinco medios y días después vetó a todos los periodistas",
+    body: "Una investigación de openDemocracy y un consorcio internacional sostuvo que una red rusa financió unos 250 artículos en portales argentinos en 2024. El 6 de abril, el Gobierno retiró las acreditaciones de Ámbito, Tiempo Argentino, La Patriada, A24 y El Destape, y presentó la medida como “preventiva”. Infobae y El Cronista también figuraban en la investigación y conservaron las suyas, sin explicación oficial. El 23 de abril, tras una denuncia contra dos periodistas de TN por filmar dentro de la Casa Rosada, vetó el ingreso de todos los acreditados y cerró la Sala de Periodistas, que reabrió a principios de mayo con restricciones.",
+    flag: "Los cinco medios no perdieron la credencial por haber revelado la filtración: el Gobierno los consideró involucrados. openDemocracy reconoció que no hay pruebas concluyentes de los pagos, y algunos medios afectados calificaron la medida de represalia.",
+    sources: [
+      {
+        t: "La Opinión Austral — Casa Rosada quitó acreditaciones a cinco medios tras denuncia por financiamiento ruso",
+        u: "https://laopinionaustral.com.ar/argentina/casa-rosada-quito-acreditaciones-a-cinco-medios-tras-denuncia-por-financiamiento-ruso-649593.html"
+      },
+      {
+        t: "Nueva Ciudad — El Gobierno vetó el acceso a la Casa Rosada de periodistas de medios opositores bajo el pretexto del espionaje ruso",
+        u: "https://www.nueva-ciudad.com.ar/notas/202604/57629-el-gobierno-veto-el-acceso-a-la-casa-rosada-de-periodistas-de-medios-opositores-bajo-el-pretexto-del-espionaje-ruso.html"
+      },
+      {
+        t: "Buenos Aires Herald — Leaked documents allege Argentine outlets paid to push pro-Russia content",
+        u: "https://buenosairesherald.com/politics/leaked-documents-allege-argentine-outlets-paid-to-push-pro-russia-content"
+      },
+      {
+        t: "Ámbito — El Gobierno negó el ingreso de todos los periodistas acreditados en Casa Rosada",
+        u: "https://www.ambito.com/politica/el-gobierno-nego-el-ingreso-todos-los-periodistas-acreditados-casa-rosada-n6269917"
+      },
+      {
+        t: "El Litoral — El Gobierno reabre la sala de prensa de Casa Rosada con restricciones",
+        u: "https://www.ellitoral.com.ar/nacional/2026-5-4-8-41-0-el-gobierno-reabre-la-sala-de-prensa-de-casa-rosada-con-restricciones"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "25 de agosto de 2026",
+    sort: "2026-08-25",
+    cat: "dichos",
+    title: "“Son unas mierdas humanas mentirosas”: Milei contra los periodistas que informaban sobre la morosidad",
+    body: "En una jornada de publicaciones en X sobre la morosidad, el Presidente escribió que los periodistas que agitaban el tema eran “imbéciles con déficit de IQ” y/o “unas mierdas humanas mentirosas”. El mismo día respaldó el planteo del ministro Luis Caputo de sancionar por ley la publicación de información inexacta sobre funcionarios.",
+    quote: {
+      t: "Esto muestra que los periodistas que se han dedicado a agitar el tema son imbéciles con déficit de IQ y/o son unas mierdas humanas mentirosas.",
+      c: "Javier Milei, X, 25 de agosto de 2026 (según El Ciudadano)"
+    },
+    flag: "La cita se reproduce textual por su valor documental.",
+    sources: [
+      {
+        t: "El Ciudadano — “Masterclass” y “mierda humana”: la enérgica jornada tuitera de Milei y nuevos ataques al periodismo",
+        u: "https://elciudadanoweb.com/masterclass-y-mierda-humana-la-energica-jornada-tuitera-de-milei-y-nuevos-ataques-al-periodismo/"
+      },
+      {
+        t: "teleSUR — Milei y Caputo piden ley para castigar a periodistas en Argentina",
+        u: "https://www.telesurtv.net/milei-y-caputo-ley-para-castigar-periodistas/"
+      }
+    ]
+  },
+  {
+    year: 2021,
+    date: "Diciembre de 2021",
+    sort: "2021-12-18",
+    cat: "libra",
+    title: "Antes de $LIBRA: el diputado Milei promocionó CoinX, que prometía ganancias en dólares y terminó denunciada por estafa",
+    body: "A semanas de asumir como diputado, Milei recomendó en Instagram la plataforma CoinX World, que ofrecía rendimientos de hasta 8% mensual en dólares. En 2022 la Comisión Nacional de Valores le ordenó cesar la actividad porque no estaba habilitada, y en 2023 afectados la denunciaron por fraude ante el juzgado de Ariel Lijo. Milei sostuvo que solo había dado su opinión y reconoció que cobraba por darla.",
+    quote: {
+      t: "Yo mis opiniones las cobro, claro.",
+      c: "Javier Milei, entrevista con Ernesto Tenembaum, junio de 2022 (según elDiario.es)"
+    },
+    flag: "No encontramos condenas en la causa. Según elDiario.es, Milei nunca fue llamado a declarar.",
+    sources: [
+      {
+        t: "Perfil — CoinX: el antecedente de Javier Milei recomendando otra supuesta estafa cripto",
+        u: "https://www.perfil.com/noticias/politica/coinx-el-antecedente-de-javier-milei-recomendando-otra-supuesta-estafa-cripto.phtml"
+      },
+      {
+        t: "elDiario.es — Los vínculos de Milei con las estafas cripto: $LIBRA, CoinX y las sospechas de lavado de dinero del narco",
+        u: "https://www.eldiario.es/internacional/vinculos-milei-estafas-cripto-libra-coinx-sospechas-lavado-dinero-narco_1_13121941.html"
+      }
+    ]
+  },
+  {
+    year: 2023,
+    date: "5 de julio de 2023",
+    sort: "2023-07-05",
+    cat: "elecciones",
+    title: "Denuncias de venta de candidaturas en La Libertad Avanza: la fiscalía investigó y archivó de forma provisoria",
+    body: "Juan Carlos Blumberg y exaliados denunciaron que en el espacio de Milei se cobraba por lugares en las listas; Blumberg habló de hasta US$ 50.000 y mencionó, entre otros, a Karina Milei. El fiscal electoral Ramiro González abrió una investigación preliminar. Milei calificó las acusaciones de infundadas y prometió denunciar a quienes las hicieron. En marzo de 2024 el fiscal dispuso el archivo provisorio.",
+    flag: "La venta de candidaturas no se probó. El fiscal consideró que los testimonios no aportaban datos concretos y archivó hasta que surjan nuevos elementos. Milei celebró la decisión.",
+    sources: [
+      {
+        t: "Infobae — La Justicia abrió una investigación por las denuncias de candidaturas compradas en el partido de Javier Milei",
+        u: "https://www.infobae.com/judiciales/2023/07/05/la-justicia-abrio-una-investigacion-por-las-denuncias-de-candidaturas-compradas-en-el-partido-de-javier-milei/"
+      },
+      {
+        t: "elDiarioAR — Escala el conflicto por supuestas ventas de candidaturas y la Justicia abrió una investigación preliminar",
+        u: "https://www.eldiarioar.com/politica/elecciones-2023/escala-conflicto-supuestas-ventas-candidaturas-fuerza-javier-milei-justicia-abrio-investigacion-preliminar_1_10356418.html"
+      },
+      {
+        t: "La Nación — La fiscalía ordenó el “archivo provisorio” de la investigación por la supuesta venta de candidaturas",
+        u: "https://www.lanacion.com.ar/politica/la-fiscalia-ordeno-el-archivo-provisorio-de-la-investigacion-por-la-supuesta-venta-de-candidaturas-nid22032024/"
+      }
+    ]
+  },
+  {
+    year: 2023,
+    date: "13 de noviembre de 2023",
+    sort: "2023-11-13",
+    cat: "dichos",
+    title: "Plagio: las denuncias contra Milei por publicar como propios textos ajenos llegaron al debate presidencial",
+    body: "En el debate del 12 de noviembre de 2023, Sergio Massa le reprochó denuncias de plagio. Tiempo Argentino recopiló seis columnas de 2016, 2017 y 2019 con fragmentos de autores como Hayek, Hazlitt y Walter Block, además de pasajes del libro “Pandenomics”. En 2024, ya presidente, surgieron acusaciones sobre otro libro y el vocero Manuel Adorni negó que hubiera plagio.",
+    quote: {
+      t: "No hay ningún tipo de plagios, todo está enmarcado en la ley de propiedad intelectual.",
+      c: "Manuel Adorni, vocero presidencial, 21 de mayo de 2024, sobre “Capitalismo, socialismo y la trampa neoclásica” (según La Nación)"
+    },
+    flag: "Son denuncias periodísticas y políticas, sin condena. No encontramos una respuesta de Milei sobre las columnas. La desmentida de Adorni se refiere solo al libro de 2024.",
+    sources: [
+      {
+        t: "Tiempo Argentino — Debate y plagio: las denuncias contra Milei por publicar como propios textos ajenos",
+        u: "https://www.tiempoar.com.ar/ta_article/milei-debate-plagio-denuncias/"
+      },
+      {
+        t: "El Cronista — Libros, publicaciones y spots de campañas: las denuncias de plagio contra Javier Milei",
+        u: "https://www.cronista.com/economia-politica/libros-publicaciones-y-spots-de-campanas-las-denuncias-de-plagio-contra-javier-milei/"
+      },
+      {
+        t: "La Nación — Las acusaciones de plagio al libro del Presidente, que se presenta esta noche en el Luna Park",
+        u: "https://www.lanacion.com.ar/cultura/las-acusaciones-de-plagio-al-libro-del-presidente-que-se-presenta-esta-noche-en-el-luna-park-nid22052024/"
+      }
+    ]
+  },
+  {
+    year: 2023,
+    date: "11 de diciembre de 2023",
+    sort: "2023-12-11",
+    cat: "karina",
+    title: "Primer día de gobierno: Milei cambió el decreto antinepotismo para nombrar a su hermana Karina",
+    body: "El 11 de diciembre de 2023 el Boletín Oficial publicó el Decreto 12/2023, que modificó la norma firmada por Mauricio Macri en 2018 que impedía designar familiares. La prohibición se mantuvo para los demás funcionarios, pero quedaron exceptuados los nombramientos que hace el Presidente. Así Karina Milei pudo asumir como secretaria general de la Presidencia, con rango de ministra.",
+    sources: [
+      {
+        t: "La Nación — Javier Milei modificó el decreto de Mauricio Macri que impedía nombrar a familiares en cargos públicos",
+        u: "https://www.lanacion.com.ar/politica/javier-milei-modifico-el-decreto-de-mauricio-macri-que-impedia-nombrar-a-familiares-en-cargos-nid11122023/"
+      },
+      {
+        t: "El Comercio (Perú) — Javier Milei derogó decreto de Macri contra el nepotismo para nombrar a su hermana Karina",
+        u: "https://elcomercio.pe/mundo/latinoamerica/javier-milei-derogo-decreto-de-mauricio-macri-contra-el-nepotismo-para-nombrar-a-su-hermana-karina-milei-secretaria-general-de-la-presidencia-de-argentina-casa-rosada-decreto-de-necesidad-y-urgencia-dnu-noticia/"
+      }
+    ]
+  },
+  {
+    year: 2025,
+    date: "5 de marzo de 2025",
+    sort: "2025-03-05",
+    cat: "karina",
+    title: "Denunciaron a Karina Milei por cobrar para llegar al Presidente: un orfebre dijo que le pidieron US$ 2.000",
+    body: "Los diputados de la Coalición Cívica Maximiliano Ferraro y Mónica Frade denunciaron a Karina Milei por presunto cohecho y tráfico de influencias, en el marco del caso $LIBRA. El escrito cita al orfebre Juan Carlos Pallarols, según quien, para concretar una audiencia con Javier Milei, le pidieron un depósito de US$ 2.000. La causa quedó en el juzgado de Marcelo Martínez de Giorgi.",
+    flag: "No se probó. En octubre de 2026 el juez sobreseyó a Karina Milei en la causa $LIBRA al considerar no acreditado que pidiera o recibiera dinero para facilitar reuniones. La PIA insistió ante la Cámara en que el cierre es prematuro.",
+    sources: [
+      {
+        t: "DataClave — Los detalles de la denuncia contra Karina Milei presentada por diputados de la Coalición Cívica",
+        u: "https://www.dataclave.com.ar/poder/los-detalles-de-la-denuncia-contra-karina-milei-presentada-por-diputados-de-la-coalicion-civica_a67c8948a6fe52c3cf74b26fd"
+      },
+      {
+        t: "Política Argentina — Denunciaron a Karina Milei por tráfico de influencias en el marco del escándalo cripto de $LIBRA",
+        u: "https://www.politicargentina.com/notas/202503/64337-denunciaron-a-karina-milei-por-trafico-de-influencias-en-el-marco-del-escandalo-cripto-de-libra.html"
+      },
+      {
+        t: "Infobae — La Justicia sobreseyó al presidente Javier Milei y a su hermana Karina en la causa $LIBRA",
+        u: "https://www.infobae.com/judiciales/2026/10/23/la-justicia-sobreseyo-al-presidente-javier-milei-y-a-su-hermana-karina-en-la-causa-libra/"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "8 de mayo de 2026",
+    sort: "2026-05-08",
+    cat: "coimas",
+    title: "Imputaron a Demian Reidel, exasesor de Milei, por los gastos con tarjetas corporativas de Nucleoeléctrica",
+    body: "El fiscal Ramiro González imputó a Demian Reidel, expresidente de Nucleoeléctrica Argentina, en una causa por consumos con la tarjeta corporativa de la empresa estatal entre marzo de 2025 y febrero de 2026. Bajo la lupa hay gastos en el exterior como free shop, hoteles de lujo, discotecas y servicios de playa, y adelantos de efectivo. Reidel había salido de la empresa en febrero, en medio de otras denuncias por sobreprecios.",
+    quote: {
+      t: "Mis resúmenes de tarjeta corporativa no muestran ningún gasto personal.",
+      c: "Demian Reidel, X, 1 de mayo de 2026 (según La Política Online)"
+    },
+    flag: "Imputación no es condena. Los consumos corresponden a la cuenta de la empresa y las notas no atribuyen cada operación a Reidel, que sostiene que se mezclan gastos de todas las tarjetas.",
+    sources: [
+      {
+        t: "Tiempo Argentino — Imputaron a Demian Reidel por los gastos con tarjetas de crédito en Nucleoeléctrica",
+        u: "https://www.tiempoar.com.ar/ta_article/imputaron-demian-reidel-por-los-gastos-con-tarjetas-de-credito-en-nucleoelectrica"
+      },
+      {
+        t: "La Política Online — Imputaron a Reidel por el descontrol de gastos con las tarjetas de Nucleoeléctrica",
+        u: "https://www.lapoliticaonline.com/judiciales/imputaron-a-reidel-por-el-descontrol-de-gastos-con-las-tarjetas-de-nucleoelectrica-9777/"
+      },
+      {
+        t: "Perfil — Imputaron a Demian Reidel, ex asesor de Milei, por los gastos en Nucleoeléctrica",
+        u: "https://noticias.perfil.com/noticias/politica/imputaron-a-demian-reidel-ex-asesor-de-milei-por-los-gastos-en-nucleoeletrica.phtml"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "8 de octubre de 2026",
+    sort: "2026-10-08",
+    cat: "deuda",
+    title: "La Auditoría atribuyó al Banco Central una pérdida de US$ 1.023 millones con el oro, y denunciaron a Caputo y Bausili",
+    body: "La Auditoría General de la Nación (AGN) informó que el Banco Central perdió US$ 1.023 millones en operaciones con derivados ligados al oro de las reservas. El abogado Gregorio Dalbón amplió una denuncia penal que, según Mi Periódico, alcanza al ministro Luis Caputo, al presidente del BCRA, Santiago Bausili, y a otros dos funcionarios, y pidió allanar el Central. El BCRA rechazó la conclusión y sostuvo que su posición en oro dejó en 2025 un resultado neto positivo de US$ 2.505 millones.",
+    quote: {
+      t: "Una operación financiera no puede ser de cobertura y especulativa a la vez.",
+      c: "Comunicado del BCRA, 8 de octubre de 2026 (según Infobae)"
+    },
+    flag: "No hay imputados: es una denuncia, y no nos consta que el juez haya ordenado el allanamiento. La AGN y el BCRA discrepan sobre si hubo pérdida.",
+    sources: [
+      {
+        t: "Infobae — El oro de la polémica: reservas, “error de cálculo” y acusaciones entre el BCRA y la AGN",
+        u: "https://www.infobae.com/economia/2026/10/10/el-oro-de-la-polemica-reservas-error-de-calculo-acusacion-cruzadas-y-otras-claves-del-fuerte-cruce-entre-el-bcra-y-la-agn/"
+      },
+      {
+        t: "El Destape — Qué dice la denuncia de la AGN sobre la pérdida de millones de USD vinculados al oro del BCRA",
+        u: "http://www.eldestapeweb.com/economia/dice-denuncia-agn-perdida-millones-usd-vinculados-oro-bcra-2026108183027"
+      },
+      {
+        t: "Mi Periódico — Reservas de oro: pidieron allanar el Banco Central y ampliaron la denuncia",
+        u: "https://www.miperiodico.com.ar/2026/10/19/reservas-oro-bcra-denuncia-allanamiento/"
+      }
+    ]
+  },
+  {
+    year: 2024,
+    date: "1 de junio de 2024",
+    sort: "2024-06-01",
+    cat: "justicia",
+    title: "Denuncias por espionaje ilegal contra Posse y Santiago Caputo llegaron al juzgado de Servini",
+    body: "Semanas de internas por el control de la inteligencia terminaron en Comodoro Py: la jueza María Servini quedó a cargo de una denuncia de Fernando Miguez contra el entonces jefe de Gabinete, Nicolás Posse, el asesor Santiago Caputo y el jefe de la AFI, Silvestre Sívori. Según La Política Online, el escrito también menciona a Martín Menem y Manuel Adorni, y pide investigar si se usaron fondos reservados para “sobornar a periodistas y legisladores”.",
+    flag: "Son denuncias en etapa inicial, sin imputaciones conocidas. No encontramos información sobre cómo siguió la causa ni respuestas de los denunciados.",
+    sources: [
+      {
+        t: "La Política Online — Servini de Cubría investiga denuncias por espionaje ilegal contra Posse y Santiago Caputo",
+        u: "https://www.lapoliticaonline.com/judiciales/denunciaron-a-posse-santiago-caputo-silvestre-sivori-martin-menem-y-adorni-por-espionaje-ilegal-y-sobornos/"
+      },
+      {
+        t: "Política Argentina — Guerra de espionaje ilegal: el triunfo de Santiago Caputo y la vuelta de los “malos” a la AFI, según Pagni",
+        u: "https://www.politicargentina.com/notas/202406/58763-guerra-de-espionaje-ilegal-el-triunfo-de-santiago-caputo-con-stiuso-y-la-vuelta-de-los-malos-a-la-afi-de-milei-segun-pagni.html"
+      }
+    ]
   }
 ];
