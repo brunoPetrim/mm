@@ -71,13 +71,13 @@ const t = {
   plinkTitle: "Copiar el link directo a este registro",
   backtop: "↑ Volver al inicio",
   toastCopied: "Link copiado.", toastItemCopied: "Link del registro copiado.",
-  title: "Mileimiente — la línea de tiempo de Javier Milei, con fuentes",
-  ogTitle: "Mileimiente — nada de esto es inventado, chequeá la fuente",
+  title: "Milei MIENTE — la línea de tiempo de Javier Milei, con fuentes",
+  ogTitle: "Milei MIENTE — nada de esto es inventado, chequeá la fuente",
   desc: `${N} registros sobre Javier Milei y su gobierno, de ${YEAR_MIN} a ${YEAR_MAX}: $LIBRA, ANDIS, Espert, promesas económicas, FMI, jubilados, discapacidad, universidades, prensa y política exterior — cada uno con el link a la fuente original.`,
-  shareText: `Mileimiente — ${N} registros sobre Javier Milei y su gobierno, cada uno con el link a la fuente. Nada de esto es inventado: chequeá la fuente.`,
-  imgAlt: `Mileimiente — ${N} registros con fuente sobre Javier Milei, de ${YEAR_MIN} a ${YEAR_MAX}`,
+  shareText: `Milei MIENTE — ${N} registros sobre Javier Milei y su gobierno, cada uno con el link a la fuente. Nada de esto es inventado: chequeá la fuente.`,
+  imgAlt: `Milei MIENTE — ${N} registros con fuente sobre Javier Milei, de ${YEAR_MIN} a ${YEAR_MAX}`,
   ogImage: `${SITE}/og-image.png?v=${N}`,
-  keywords: ["Javier Milei","Mileimiente","$LIBRA","Karina Milei","ANDIS","Spagnuolo","Espert","Fred Machado","Adorni","FMI","swap Estados Unidos","jubilados","discapacidad","Garrahan","universidades","reforma laboral","DNU 70/2023","Lijo","Corte Suprema","Pablo Grillo","Villarruel","Ficha Limpia","inflación","pobreza INDEC","motosierra","línea de tiempo","chequeo","fuentes"].join(", "),
+  keywords: ["Javier Milei","Milei MIENTE","$LIBRA","Karina Milei","ANDIS","Spagnuolo","Espert","Fred Machado","Adorni","FMI","swap Estados Unidos","jubilados","discapacidad","Garrahan","universidades","reforma laboral","DNU 70/2023","Lijo","Corte Suprema","Pablo Grillo","Villarruel","Ficha Limpia","inflación","pobreza INDEC","motosierra","línea de tiempo","chequeo","fuentes"].join(", "),
   newsKeywords: "Javier Milei, $LIBRA, ANDIS, Karina Milei, FMI, Argentina, gobierno",
   ldListName: `Línea de tiempo: Javier Milei, ${YEAR_MIN}–${YEAR_MAX}`,
   ldListDesc: "Registros cronológicos con las fuentes periodísticas y oficiales de cada episodio."
@@ -149,7 +149,7 @@ function jsonld() {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "WebSite", "@id": `${base}/#website`, url: t.href, name: "Mileimiente", description: t.desc, inLanguage: t.lang },
+      { "@type": "WebSite", "@id": `${base}/#website`, url: t.href, name: "Milei MIENTE", description: t.desc, inLanguage: t.lang },
       { "@type": "WebPage", "@id": `${base}/#webpage`, url: t.href, name: t.title, description: t.desc,
         isPartOf: { "@id": `${base}/#website` }, inLanguage: t.lang,
         datePublished: UPDATED, dateModified: UPDATED,
@@ -196,7 +196,7 @@ ${items.filter(i => i.year === y).map(card).join("\n")}
 <title>${esc(t.title)}</title>
 <meta name="description" content="${esc(t.desc)}">
 <meta name="keywords" content="${esc(t.keywords)}">
-<meta name="author" content="Mileimiente">
+<meta name="author" content="Milei MIENTE">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="googlebot" content="index, follow">
 <meta name="language" content="${t.lang}">
@@ -208,7 +208,7 @@ ${items.filter(i => i.year === y).map(card).join("\n")}
 <link rel="alternate" hreflang="x-default" href="${t.href}">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Mileimiente">
+<meta property="og:site_name" content="Milei MIENTE">
 <meta property="og:locale" content="${t.locale}">
 <meta property="og:url" content="${t.href}">
 <meta property="og:title" content="${esc(t.ogTitle)}">
@@ -237,8 +237,8 @@ ${items.filter(i => i.year === y).map(card).join("\n")}
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
-<meta name="apple-mobile-web-app-title" content="Mileimiente">
-<meta name="application-name" content="Mileimiente">
+<meta name="apple-mobile-web-app-title" content="Milei MIENTE">
+<meta name="application-name" content="Milei MIENTE">
 
 <script type="application/ld+json">
 ${JSON.stringify(jsonld(), null, 1)}
@@ -253,7 +253,7 @@ ${CSS}
 
 <header class="hero" id="top">
  <div class="hero-inner">
-  <h1>Mileimiente</h1>
+  <h1>Milei <span class="miente">MIENTE</span></h1>
   <p class="tagline">${esc(t.tagline)}</p>
   <h2 class="subhead">${esc(t.subhead)}</h2>
   <p class="lede">${esc(t.lede)}</p>
@@ -433,7 +433,7 @@ if(navigator.share){
   document.querySelectorAll('[data-share="native"]').forEach(function(b){
     b.hidden = false;
     b.addEventListener("click", function(){
-      navigator.share({ title: "Mileimiente", text: T.shareText, url: pageUrl() }).catch(function(){});
+      navigator.share({ title: "Milei MIENTE", text: T.shareText, url: pageUrl() }).catch(function(){});
     });
   });
 }
@@ -482,8 +482,8 @@ fs.writeFileSync(path.join(__dirname, "og-image.html"), `<!DOCTYPE html>
   body::before{content:"";position:absolute;inset:0;
     background:radial-gradient(900px 420px at 50% -10%, rgba(108,180,238,.20), transparent 70%)}
   .rule{width:92px;height:4px;background:#6cb4ee;border-radius:4px;margin-bottom:34px}
-  h1{font-family:Georgia,"Times New Roman",serif;font-size:140px;line-height:.92;
-     letter-spacing:-6px;font-weight:700;margin-bottom:26px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:150px;line-height:.92;
+     letter-spacing:-5px;font-weight:700;margin-bottom:26px}
   p.tag{font-family:Georgia,"Times New Roman",serif;font-size:44px;line-height:1.22;
      color:#6cb4ee;letter-spacing:-.5px;margin-bottom:40px}
   .foot{display:flex;align-items:center;gap:18px;font-size:23px;font-weight:600;
@@ -493,7 +493,7 @@ fs.writeFileSync(path.join(__dirname, "og-image.html"), `<!DOCTYPE html>
 </style></head>
 <body>
   <div class="rule"></div>
-  <h1>Mileimiente</h1>
+  <h1>Milei <span style="color:#6cb4ee">MIENTE</span></h1>
   <p class="tag">Nada de esto es inventado.<br>Chequeá la fuente.</p>
   <div class="foot"><span>${N} registros con fuente</span><span class="dot"></span><span>${YEAR_MIN} — ${YEAR_MAX}</span></div>
   <div class="bar"></div>
@@ -538,7 +538,7 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"),
     <priority>1.0</priority>
     <image:image>
       <image:loc>${SITE}/og-image.png</image:loc>
-      <image:title>Mileimiente</image:title>
+      <image:title>Milei MIENTE</image:title>
       <image:caption>Nada de esto es inventado. Chequeá la fuente.</image:caption>
     </image:image>
   </url>
@@ -547,7 +547,7 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"),
 
 /* ---------- favicon ---------- */
 fs.writeFileSync(path.join(ROOT, "favicon.svg"),
-`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mileimiente">
+`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Milei MIENTE">
   <rect width="64" height="64" rx="13" fill="#111316"/>
   <text x="32" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
         font-size="34" font-weight="700" fill="#6cb4ee">MM</text>
@@ -556,7 +556,7 @@ fs.writeFileSync(path.join(ROOT, "favicon.svg"),
 
 /* ---------- webmanifest ---------- */
 fs.writeFileSync(path.join(ROOT, "site.webmanifest"), JSON.stringify({
-  name: "Mileimiente", short_name: "Mileimiente", description: t.desc,
+  name: "Milei MIENTE", short_name: "Milei MIENTE", description: t.desc,
   lang: "es-AR", start_url: "/", display: "browser",
   background_color: "#111316", theme_color: "#111316",
   icons: [

@@ -220,3 +220,5 @@ li.item[hidden]{display:none}
   .toggle-filters[aria-expanded="true"]{background:var(--ink); color:var(--bg); border-color:var(--ink)}
 }
 
+
+h1 .miente{color:var(--accent); letter-spacing:-.02em}

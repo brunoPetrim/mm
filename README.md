@@ -1,8 +1,8 @@
-# Mileimiente
+# Milei MIENTE
 
 Sitio estático (HTML único, sin dependencias) con una línea de tiempo de episodios, investigaciones,
 promesas y declaraciones del presidente Javier Milei, su gobierno y su entorno. Cada registro lleva
-links a fuentes periodísticas u oficiales. Todo en español rioplatense. Misma lógica y diseño que flaviomente.
+links a fuentes periodísticas u oficiales. Todo en español rioplatense.
 
 ## Estructura
 - `src/parts/parteN.js` — CONTENIDO (un archivo por tema). Formato de cada registro: `year, date, sort, cat, title, body, quote?, flag?, sources[{t,u}]`.
@@ -13,7 +13,7 @@ links a fuentes periodísticas u oficiales. Todo en español rioplatense. Misma 
 
 ## Editar y publicar
 1. Editá/agregá registros en `src/parts/*.js`, después corré `node src/build.js`.
-2. Si cambió la cantidad de registros, rehacé `og-image.png` (ver comando en el README de flaviomente).
+2. Si cambió la cantidad de registros, rehacé `og-image.png` (comando en `CLAUDE.md`).
 3. Subí la carpeta a un repo de GitHub y activá Pages (rama main, raíz). El `CNAME` ya apunta a `mileimiente.com`.
    Actualizá `UPDATED`/`UPDATED_LABEL` en `src/build.js` en cada actualización.
 
