@@ -11,8 +11,8 @@ const { CATS, ITEMS } = require("./timeline-data.js");
 
 const ROOT = path.join(__dirname, "..");
 const SITE = "https://mileimiente.com";   // <= dominio canónico
-const UPDATED = "2026-12-21";
-const UPDATED_LABEL = "21 de diciembre de 2026";
+const UPDATED = "2026-12-22";
+const UPDATED_LABEL = "22 de diciembre de 2026";
 
 /* ---------- helpers ---------- */
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -31,8 +31,8 @@ function isoOf(it) {
   return m ? m[1] : String(it.year);
 }
 
-/* ---------- ordena e identifica ---------- */
-const items = ITEMS.slice().sort((a, b) => a.year - b.year || isoOf(a).localeCompare(isoOf(b)));
+/* ---------- ordena (más nuevo primero) e identifica ---------- */
+const items = ITEMS.slice().sort((a, b) => b.year - a.year || isoOf(b).localeCompare(isoOf(a)));
 const seen = new Set();
 items.forEach(it => {
   if (!CATS[it.cat]) throw new Error("categoría desconocida: " + it.cat + " en " + it.title);
@@ -45,8 +45,8 @@ items.forEach(it => {
   it.iso = isoOf(it);
 });
 
-const YEAR_MIN = items[0].year;
-const YEAR_MAX = items[items.length - 1].year;
+const YEAR_MIN = items[items.length - 1].year;
+const YEAR_MAX = items[0].year;
 const N = items.length;
 
 /* ---------- textos de interfaz ---------- */
@@ -159,7 +159,7 @@ function jsonld() {
         mainEntity: { "@id": `${base}/#timeline` } },
       { "@type": "ImageObject", "@id": `${base}/#primaryimage`, url: t.ogImage, contentUrl: t.ogImage, width: 1200, height: 630, caption: t.ogTitle },
       { "@type": "ItemList", "@id": `${base}/#timeline`, name: t.ldListName, description: t.ldListDesc,
-        itemListOrder: "https://schema.org/ItemListOrderAscending", numberOfItems: N,
+        itemListOrder: "https://schema.org/ItemListOrderDescending", numberOfItems: N,
         itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.title, url: `${t.href}#${it.id}`,
           item: { "@type": "CreativeWork", name: it.title, abstract: it.body.slice(0, 260), datePublished: it.iso,
             url: `${t.href}#${it.id}`, inLanguage: t.lang, citation: it.sources.map(s => s.u) } })) }

@@ -331,6 +331,47 @@ module.exports = [
   },
   {
     year: 2026,
+    date: "24 de noviembre de 2026",
+    sort: "2026-11-24",
+    cat: "exterior",
+    title: "Brasil decidió que su embajador no vuelva a la Argentina después de que Quirno pusiera en duda la elección",
+    body: "El gobierno de Lula resolvió que Julio Bitelli no retome sus funciones en Buenos Aires, adonde solo puede volver a retirar sus pertenencias; la relación quedó a nivel de encargado de negocios. Según Agência Brasil, el 21 de noviembre el canciller Pablo Quirno había dicho en televisión que ciertas situaciones de la elección brasileña ponían “de alguna manera” en duda todo el escenario, sin precisar cuáles. Bitelli había sido llamado a consultas en julio, tras los insultos de Milei a Lula. El de Milei fue el único gobierno de Sudamérica que no felicitó al ganador.",
+    flag: "Las palabras de Quirno están traducidas de la versión en portugués de Agência Brasil. La nota no recoge una respuesta del Gobierno argentino a la decisión.",
+    sources: [
+      { t: "Agência Brasil — Brasil decide que embaixador não deve voltar à Argentina de Milei", u: "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-decide-que-embaixador-nao-deve-mais-voltar-argentina-de-milei" },
+      { t: "Chequeado — Milei en la cumbre del Mercosur: cómo es la relación entre la Argentina y Brasil en medio de las tensiones con Lula", u: "https://chequeado.com/el-explicador/milei-en-la-cumbre-del-mercosur-como-es-la-relacion-entre-la-argentina-y-brasil-en-medio-de-las-tensiones-con-lula/" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "exterior",
+    title: "La policía de Brasil allanó en una causa por lavado que investiga a Flávio Bolsonaro, el candidato que apoyó Milei",
+    body: "La Policía Federal brasileña hizo allanamientos autorizados por el Supremo en una causa por presunto lavado de dinero y evasión de divisas, vinculada a empresas de apuestas, que alcanza al senador Flávio Bolsonaro y al abogado Willer Tomaz. Según CNN Brasil, la investigación sobre ellos corre desde octubre de 2026. Milei había participado en julio del acto que lanzó la candidatura presidencial de Flávio, derrotado luego por Lula. Tomaz negó que hubiera lavado de dinero y dijo que “ser investigado no significa ser culpable”.",
+    flag: "Flávio Bolsonaro está investigado: no fue acusado formalmente ni condenado. La causa no involucra a Milei. Al publicarse la nota de CNN Brasil, su defensa todavía no había respondido sobre este operativo.",
+    sources: [
+      { t: "CNN Brasil — Flávio Bolsonaro e Willer Tomaz são alvos de operação da PF em inquérito que apura lavagem de dinheiro e evasão de divisa", u: "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/flavio-bolsonaro-e-willer-tomaz-sao-alvos-de-operacao-da-pf-em-inquerito-que-apura-lavagem-de-dinheiro-e-evasao-de-divisa/" },
+      { t: "Exame — PF faz buscas contra Flávio Bolsonaro e Willer Tomaz em investigação sobre bets", u: "https://exame.com/brasil/pf-buscas-flavio-bolsonaro-willer-tomaz-bets/" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "exterior",
+    title: "19 viajes a Estados Unidos y todavía siete provincias argentinas sin visitar como presidente",
+    body: "Desde que asumió, en diciembre de 2023, Milei acumula al menos 19 viajes a Estados Unidos, contando la cumbre del G20 en Miami de diciembre de 2026. En cambio, según los relevamientos publicados, todavía no visitó Chubut, Formosa, Jujuy, La Pampa, La Rioja, Salta ni San Luis. A mediados de octubre la lista era de ocho e incluía Catamarca, donde estuvo a fines de ese mes.",
+    flag: "El conteo varía según la fuente: algunos medios ya hablan de 20 viajes a Estados Unidos. La lista de provincias parte de un relevamiento de octubre de 2026, al que descontamos Catamarca; no encontramos visitas posteriores a las otras siete.",
+    sources: [
+      { t: "Data Diario — Milei vuelve a Estados Unidos: cuántos viajes hizo a dicho país desde que asumió la Presidencia", u: "https://www.datadiario.com/politica/javier-milei-vuelve-a-viajar-estados-unidos-es-la-vez-19-desde-que-asumio-en-2023-2026127910" },
+      { t: "Examedia / Clarín — Los viajes internacionales de Javier Milei: Estados Unidos como principal destino", u: "https://examedia.com.ar/portada/post/88050420" },
+      { t: "Diario Río Negro — La agenda de Javier Milei para cerrar 2026 luego de su paso por Catamarca", u: "https://www.rionegro.com.ar/politica/de-la-patagonia-al-litoral-la-agenda-de-javier-milei-para-cerrar-2026-luego-de-su-paso-por-catamarca-4776879/" },
+      { t: "Hurlingham Post — Milei vuelve a EE.UU.: 45 viajes al exterior y provincias pendientes", u: "https://hurlinghampost.com/milei-vuelve-a-eeuu-45-viajes-al-exterior-y-millones-en-gastos-que-el-gobierno-no-transparenta/" }
+    ]
+  },
+  {
+    year: 2026,
     date: "26 de noviembre de 2026",
     sort: "2026-11-26",
     cat: "exterior",
@@ -357,6 +398,33 @@ module.exports = [
       { t: "La Nación (edición en inglés) — US confirms it renewed $20 billion lifeline for Argentina as debt fears grip markets", u: "https://lanacion.com.ar/usa/us-confirms-it-renewed-20-billion-lifeline-for-argentina-as-debt-fears-grip-markets-nid15122026" },
       { t: "El Cronista — La muralla de pagos en dólares en 2027 todavía condiciona el riesgo país", u: "https://www.cronista.com/finanzas-mercados/la-muralla-de-pagos-en-dolares-en-2027-todavia-condiciona-el-riesgo-pais" },
       { t: "Memo — La deuda en dólares suma presión: en 2027 vencen más de US$22.000 millones", u: "https://www.memo.com.ar/economia/la-deuda-en-dolares-presiona-al-riesgo-pais-rumbo-a-2027/" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "deuda",
+    title: "La deuda externa llegó a un récord de US$330.147 millones",
+    body: "El INDEC informó que la deuda externa bruta alcanzó US$330.147 millones en el tercer trimestre de 2026, el nivel más alto de la serie que comenzó en 1994: US$44.200 millones más que en diciembre de 2023. Como antecedente, Néstor Kirchner anunció el 15 de diciembre de 2005 la cancelación de toda la deuda con el FMI, unos US$9.810 millones, con reservas del Banco Central. La Argentina volvió a endeudarse con el Fondo en 2018, con Mauricio Macri, y Milei firmó un nuevo acuerdo en 2025.",
+    flag: "La deuda externa bruta incluye a privados, no es lo mismo que la deuda con el FMI. En el último trimestre medido, la deuda del Gobierno bajó y la suba vino del sector privado.",
+    sources: [
+      {
+        t: "Infobae — La deuda externa de Argentina alcanza un récord de 330.147 millones de dólares",
+        u: "https://www.infobae.com/america/agencias/2026/12/22/la-deuda-externa-de-argentina-alcanza-un-record-de-330147-millones-de-dolares/"
+      },
+      {
+        t: "La Nación (2005) — La Argentina cancelará toda la deuda con el FMI",
+        u: "https://www.lanacion.com.ar/politica/la-argentina-cancelara-toda-la-deuda-con-el-fmi-nid765124/"
+      },
+      {
+        t: "Chequeado — La cancelación de la deuda con el FMI no se relacionó con un préstamo de Venezuela",
+        u: "https://chequeado.com/nota/es-falsa-esta-tapa-de-clarin-la-verdadera-habla-de-la-cancelacion-de-la-deuda-con-el-fmi-que-no-se-relaciono-con-un-prestamo-con-venezuela"
+      },
+      {
+        t: "Chequeado — Nuevo acuerdo con el FMI: la Argentina firmó 28 programas desde su ingreso",
+        u: "https://chequeado.com/el-explicador/nuevo-acuerdo-con-el-fmi-la-argentina-firmo-28-programas-desde-su-ingreso-al-organismo-en-1956/"
+      }
     ]
   }
 ];

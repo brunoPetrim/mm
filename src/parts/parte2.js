@@ -296,5 +296,165 @@ module.exports = [
       { t: "El Ancasti — La inflación de noviembre fue 1,5% y acumula un 28,3% en lo que va del año", u: "https://www.elancasti.com.ar/politica-y-economia/la-inflacion-noviembre-fue-15-y-acumula-un-283-lo-que-va-del-ano-n628064" },
       { t: "Letra P — La inflación no para: fue 2,8% en diciembre (proyección oficial de 17% para 2026)", u: "https://www.letrap.com.ar/economia/la-inflacion-no-para-fue-28-diciembre-pero-toto-caputo-festejo-el-mejor-dato-anual-2017-n5421302" }
     ]
+  },
+  {
+    year: 2026,
+    date: "16 de diciembre de 2026",
+    sort: "2026-12-16",
+    cat: "economia",
+    title: "El consumo de carne vacuna cayó a 44,4 kilos por habitante, el más bajo de la serie",
+    body: "Según la cámara frigorífica CICCRA, en los doce meses a noviembre de 2026 el consumo fue de 44,4 kilos por persona, 10,9% menos que un año antes y el nivel más bajo desde que arranca su serie, en 2005. La entidad lo atribuye a la pérdida de poder de compra, la menor oferta de hacienda y el aumento de las exportaciones. El pollo y el cerdo reemplazaron parte de la carne vacuna.",
+    flag: "Es un promedio de doce meses, no el cierre del año. El consumo total de carnes, según la misma cámara, supera los 110 kilos. La cifra también queda por debajo de los 46,9 kilos de 1920 que cita la Bolsa de Comercio de Rosario, pero comparar un siglo con métodos distintos tiene límites.",
+    sources: [
+      { t: "La Nación — El consumo de carne vacuna cayó a 44,4 kilos por habitante y marcó el nivel más bajo", u: "https://www.lanacion.com.ar/economia/campo/informe-el-consumo-de-carne-vacuna-cayo-a-444-kilos-por-habitante-y-marco-el-nivel-mas-bajo-en-mas-nid16122026/" },
+      { t: "Noticias Argentinas — Consumo de carne vacuna: 44,4 kilos por habitante, el nivel más bajo", u: "https://noticiasargentinas.com/economia/consumo-de-carne-vacuna--44-4-kilos-por-habitante--el-nivel-mas-bajo_a6b25203c4a5b9f0f0b8f9a04" },
+      { t: "La Nación — El consumo de carne vacuna cerraría 2024 en el nivel más bajo en 110 años", u: "https://www.lanacion.com.ar/economia/campo/historico-el-consumo-de-carne-vacuna-cerraria-2024-en-el-nivel-mas-bajo-en-110-anos-nid05072024/" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "18 de diciembre de 2026",
+    sort: "2026-12-18",
+    cat: "trabajo",
+    title: "El desempleo subió a 8,3%, el más alto de la gestión Milei",
+    body: "El INDEC informó una desocupación de 8,3% en el tercer trimestre de 2026, 1,7 puntos más que un año antes. Está por encima del 5,7% con el que cerró el gobierno de Alberto Fernández y por debajo del 8,9% del final del gobierno de Mauricio Macri.",
+    flag: "La comparación toma el último dato de cada gestión, no el promedio de cada mandato.",
+    sources: [
+      { t: "Infobae — Aumentó la desocupación al 8,3% en el tercer trimestre de 2026", u: "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/" },
+      { t: "Chequeado — La desocupación fue del 5,7% en el cuarto trimestre de 2023, según el INDEC", u: "https://chequeado.com/el-explicador/la-desocupacion-fue-del-57-en-el-cuarto-trimestre-de-2023-segun-el-indec/" },
+      { t: "El Litoral — El desempleo alcanzó el 8,9% en el último trimestre de 2019", u: "https://www.ellitoral.com/economia/desempleo-alcanzo-8-9-ultimo-trimestre-2019_0_9dPkoEgl87.html" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "20 de diciembre de 2026",
+    sort: "2026-12-20",
+    cat: "dichos",
+    title: "Festejando el consumo, compartió como “intento de saqueo” lo que era una protesta en un supermercado",
+    body: "Entre videos que celebraban las compras navideñas, Milei compartió en sus historias de Instagram imágenes de un Carrefour de Mar del Plata con un texto que hablaba de un intento de saqueo. Chequeado lo calificó como falso: era una protesta de organizaciones sociales del 18 de diciembre, y Carrefour aclaró que no hubo intento de saqueo sino la entrega de un petitorio.",
+    flag: "El texto que acompañaba el video no lo escribió Milei. No encontramos una rectificación ni una respuesta oficial.",
+    sources: [
+      { t: "Chequeado — Milei compartió un video en un supermercado y en redes señalan que fue un intento de saqueo: qué pasó realmente", u: "https://chequeado.com/ultimas-noticias/milei-compartio-un-video-en-un-supermercado-y-en-redes-senalan-que-fue-un-intento-de-saqueo-que-paso-realmente/" },
+      { t: "Perfil — La confusión de Milei al celebrar el boom del consumo con un video de una protesta social", u: "https://www.perfil.com/economia/la-confusion-de-milei-al-celebrar-el-boom-del-consumo-con-un-video-de-una-protesta-social-aVLPP4Y0h5iK" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "26 de noviembre de 2026",
+    sort: "2026-11-26",
+    cat: "deuda",
+    title: "La AGN confirmó que el Banco Central mandó 1.000 lingotes de oro a Londres",
+    body: "La Auditoría General de la Nación aprobó por mayoría un informe según el cual entre junio y agosto de 2024 salieron 1.000 lingotes, unas 12,5 toneladas, hacia el Banco de Inglaterra, que los custodia para el Banco de Pagos Internacionales (BIS). La AGN señaló que tardó más de un año en acceder a información y que no obtuvo los contratos. La Justicia ya había ordenado al Banco Central responder un pedido de acceso a la información de La Bancaria.",
+    flag: "El titular del Banco Central, Santiago Bausili, sostiene que el oro está en el BIS y no en una cuenta propia en Inglaterra. Ya había oro argentino en el exterior antes de este Gobierno.",
+    sources: [
+      { t: "La Nación — Tras el envío de 1.000 lingotes, el Banco Central pasó a tener casi un tercio de su oro en el exterior", u: "https://www.lanacion.com.ar/economia/tras-el-envio-de-1000-lingotes-el-banco-central-paso-a-tener-casi-un-tercio-de-su-oro-en-el-exterior-nid26112026/" },
+      { t: "Buenos Aires Herald — Auditors confirm Argentina sent 1,000 gold bars to Bank of England", u: "https://buenosairesherald.com/economics/auditors-confirm-argentina-sent-1000-gold-bars-to-bank-of-england" },
+      { t: "Perfil — Bausili volvió a hablar del oro del Banco Central y aclaró que no está en Inglaterra", u: "https://www.perfil.com/economia/bausili-volvio-a-hablar-del-oro-del-banco-central-y-aclaro-que-no-esta-en-inglaterra-abj6l6z5vvmC" },
+      { t: "iProfesional — Qué dijo el Banco Central tras el fallo que lo obliga a informar sobre el envío de oro", u: "https://www.iprofesional.com/politica/444687-que-dijo-banco-central-argentina-tras-fallo-que-obliga-informar-sobre-envio-oro-exterior" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "16 de diciembre de 2026",
+    sort: "2026-12-16",
+    cat: "trabajo",
+    title: "32.862 empleadores menos: la peor caída para los primeros 34 meses de un gobierno, según Fundar",
+    body: "Entre noviembre de 2023 y septiembre de 2026, los empleadores registrados en la Superintendencia de Riesgos del Trabajo pasaron de 512.357 a 479.495, una baja de 6,4%. Según Fundar, en el mismo lapso la caída fue de cerca de 2% con Mauricio Macri y de 1,4% con Alberto Fernández, pese a la pandemia.",
+    flag: "Es un saldo neto, no un conteo de cierres. Los datos oficiales de cierres brutos (OEDE) no muestran un récord: la caída se explica sobre todo porque abren menos empresas.",
+    sources: [
+      { t: "Fundar — Monitor mensual de empresas", u: "https://fund.ar/publicacion/monitor-mensual-de-empresas/" },
+      { t: "El Argentino — Con Milei se perdieron 32.862 empresas netas, según un informe de Fundar", u: "https://elargentino.com.ar/economia/16/12/2026/con-milei-se-perdieron-32-862-empresas-netas-segun-un-informe-de-fundar/" },
+      { t: "La Nación — La pregunta más incómoda que hay detrás del cierre de empresas en la Argentina", u: "https://www.lanacion.com.ar/economia/la-pregunta-mas-incomoda-que-hay-detras-del-cierre-de-empresas-en-la-argentina-nid19102026/" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "economia",
+    title: "El Gobierno eximió a River de impuestos de importación para ampliar el Monumental",
+    body: "Con el Decreto 1518/2026, firmado por Milei, Santilli y Caputo, River no pagará derechos de importación ni las tasas de estadística y comprobación por los materiales para ampliar y modernizar su estadio. El beneficio exige que esos bienes se destinen exclusivamente a la obra. La norma se apoya en el Código Aduanero, que permite eximir importaciones para promover actividades deportivas, y recoge los argumentos del club sobre el Mundial 2030.",
+    flag: "El decreto no informa cuánto dejará de recaudar el Estado. No es una transferencia de dinero al club.",
+    sources: [
+      { t: "Boletín Oficial — Decreto 1518/2026", u: "https://nuevaweb.boletinoficial.gob.ar/detalleAviso/primera/352158/20261222?anexos=1" },
+      { t: "iProfesional — El Gobierno eximió a River de impuestos para ampliar y techar el Monumental", u: "https://www.iprofesional.com/impuestos/472999-exencion-tributaria-river-plate-remodelar-monumental-ahorrar-millones" },
+      { t: "El Destape — En medio del ajuste, el Gobierno eximió a River del pago de impuestos para ampliar el Monumental", u: "https://www.eldestapeweb.com/politica/javier-milei-eximio-river-pago-impuestos-importacion-millonaria-ampliacion-monumental-20261222080825" },
+      { t: "Ámbito — El Gobierno eximió a River de pagar aranceles para importar los materiales de las obras del Monumental", u: "https://www.ambito.com/deportes/el-gobierno-eximio-river-pagar-aranceles-importar-los-materiales-las-obras-ampliacion-del-monumental-el-mundial-2030-n6358424" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "14 de diciembre de 2026",
+    sort: "2026-12-14",
+    cat: "economia",
+    title: "Quiso abrir la venta de tierras a extranjeros y terminó promulgando la ley que restituye los límites",
+    body: "El DNU 70/2023 había derogado la Ley de Tierras, y en septiembre de 2026 un fallo de la Corte Suprema dejó esa derogación en vigor. El proyecto de inviolabilidad de la propiedad privada buscaba flexibilizar la compra por extranjeros, pero ese capítulo cayó en el Senado por falta de votos y Diputados restituyó la ley. El Gobierno promulgó el texto como Ley 27.831: desde el 15 de diciembre vuelve el tope de 15% de tierras rurales en manos extranjeras.",
+    flag: "La flexibilización alcanzaba a extranjeros en general: no había beneficios para ninguna nacionalidad en particular.",
+    sources: [
+      { t: "Parlamentario — Se cayó la reforma de la Ley de Tierras: sin los votos, acordaron retirar el capítulo", u: "https://www.parlamentario.com/2026/08/05/se-cayo-la-reforma-de-la-ley-de-tierras-sin-los-votos-bullrich-y-aliados-acordaron-retirar-el-capitulo/" },
+      { t: "Forbes Argentina — La Corte revocó el fallo que había declarado inconstitucional la derogación de la Ley de Tierras", u: "https://www.forbesargentina.com/today/la-corte-revoco-fallo-habia-declarado-inconstitucional-derogacion-ley-tierras-n99106" },
+      { t: "Parlamentario — El Gobierno promulgó la ley de inviolabilidad de la propiedad privada", u: "https://www.parlamentario.com/2026/12/14/el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada/" },
+      { t: "iProfesional — Tierras rurales: qué límites vuelven a regir para los propietarios extranjeros", u: "https://www.iprofesional.com/legales/472005-tierras-rurales-que-limites-vuelven-a-regir-para-los-propietarios-extranjeros" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "16 de diciembre de 2026",
+    sort: "2026-12-16",
+    cat: "economia",
+    title: "La Argentina entró en recesión técnica: el PIB cayó 1,6% en el tercer trimestre",
+    body: "El INDEC informó que en el tercer trimestre de 2026 el PIB cayó 1,6% desestacionalizado frente al segundo, que ya había retrocedido 1%. Son dos trimestres seguidos en baja. La inversión cayó 4,1% y las exportaciones 3%, mientras el consumo privado subió 0,9%. Frente al mismo trimestre de 2025 la economía se contrajo 1,3%, pero el acumulado de enero a septiembre todavía muestra un crecimiento de 1%.",
+    flag: "Es una recesión técnica, según la definición habitual de dos trimestres seguidos en baja. El consenso de analistas que releva el Banco Central proyecta un rebote en el cuarto trimestre.",
+    sources: [
+      { t: "Diario Río Negro — El Indec ratificó la recesión técnica: confirmó que el PBI cayó en el tercer trimestre de 2026", u: "https://www.rionegro.com.ar/economia/el-indec-ratifico-la-recesion-tecnica-empeoro-un-dato-clave-y-confirmo-que-el-pbi-cayo-en-el-tercer-trimestre-de-2026-4839483/" },
+      { t: "DIB — Recesión confirmada: la economía cayó 1,6% en el tercer trimestre y acumula dos períodos seguidos en baja", u: "https://dib.com.ar/economia/recesion-confirmada-la-economia-cayo-16-el-tercer-trimestre-y-acumula-dos-periodos-seguidos-baja-n58047" },
+      { t: "Aire de Santa Fe — El INDEC informó que el PIB descendió 1,3% interanual y 1,6% respecto del trimestre anterior", u: "https://www.airedesantafe.com.ar/economia/el-indec-informo-que-el-pib-descendio-13-interanual-el-3-trimestre-2026-y-16-respecto-del-trimestre-anterior-n680401" }
+    ]
+  },
+  {
+    year: 2026,
+    date: "21 de diciembre de 2026",
+    sort: "2026-12-21",
+    cat: "economia",
+    title: "La actividad económica cayó 1,8% interanual en octubre: cuarta baja seguida",
+    body: "El INDEC informó que el Estimador Mensual de Actividad Económica cayó 1,8% en octubre de 2026 frente al mismo mes de 2025 y no mostró rebote respecto de septiembre. Es la cuarta caída interanual consecutiva. El comercio retrocedió 5,6% y la industria 2,6%.",
+    flag: "No todos los sectores cayeron: la minería creció 11,5% en la comparación interanual.",
+    sources: [
+      {
+        t: "Diario Río Negro — Actividad estancada: cayó 1,8% en octubre y no hubo rebote mensual",
+        u: "https://www.rionegro.com.ar/economia/actividad-estancada-cayo-18-en-octubre-2026-y-no-hubo-rebote-mensual-tras-entrar-en-recesion-tecnica-4844490/"
+      },
+      {
+        t: "Rio Times — Argentina Economy Falls 1.8% in October",
+        u: "https://www.riotimesonline.com/argentina-economy-october-2026-activity-falls-1-8-percent/"
+      },
+      {
+        t: "El Litoral — INDEC: se extendió el freno de la economía y octubre sumó la cuarta caída interanual",
+        u: "https://www.ellitoral.com/economia/indec-emae-octubre-luiscaputo-recesiontecnica-actividadeconomica-ahora-hoy_0_dkqoss56xR.html"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "16 de diciembre de 2026",
+    sort: "2026-12-16",
+    cat: "economia",
+    title: "Las fábricas usaron apenas 59,3% de su capacidad en octubre",
+    body: "Según el INDEC, la industria utilizó en octubre de 2026 el 59,3% de su capacidad instalada, contra 60,9% un año antes. Cuatro sectores operaron por debajo del 50%, entre ellos el textil, con 41,4%, y el metalmecánico, con 43,6%.",
+    flag: "No es el nivel más bajo de la serie.",
+    sources: [
+      {
+        t: "Infobae — Volvió a caer el uso de las máquinas en la industria y cuatro sectores operan por debajo del 50%",
+        u: "https://www.infobae.com/economia/2026/12/16/volvio-a-caer-el-uso-de-las-maquinas-en-la-industria-y-cuatro-sectores-operan-por-debajo-del-50/"
+      },
+      {
+        t: "INDEC — Utilización de la capacidad instalada en la industria, octubre de 2026 (PDF)",
+        u: "https://www.indec.gob.ar/uploads/informesdeprensa/capacidad_12_26AF633C8D3A.pdf"
+      },
+      {
+        t: "El Litoral — La industria volvió a operar por debajo del 60%",
+        u: "https://www.ellitoral.com/economia/indec-capacidadinstalada-industriaargentina-actividad-fabril-ahora-hoy-argentina_0_1HLAoTV2Cp.html"
+      }
+    ]
   }
 ];

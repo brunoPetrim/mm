@@ -40,7 +40,7 @@ Categorias: libra, karina, coimas, justicia, economia, deuda, jubilados, educaci
 - Texto todo em espanhol argentino (voseo na interface: "Chequeá la fuente", "Buscá", "Compartí"). Fontes: muitas locais argentinas (Chequeado, La Nación, Perfil, Infobae, Cronista, Ámbito, Letra P, Tiempo Argentino, BA Times/Herald, Boletín Oficial, INDEC) **e** internacionais em inglês (Reuters, AP, Bloomberg, Al Jazeera, NBC, CPJ, RSF, Guardian, FT…). Mirar 2–4 fontes por registro.
 
 ## Estado atual (22/12/2026)
-- 133 registros, 2020–2026 (≈59 em 2025, ≈47 em 2026; poucos antes de 2023).
+- 153 registros, 2020–2026 (≈59 em 2025, ≈67 em 2026; poucos antes de 2023).
 - Links checados com curl em 21/12/2026: 6 deram 404 e foram removidos; ~30 deram 403/timeout/502/429 (provável bloqueio a bots, vale abrir à mão).
 - Pontos fracos conhecidos: poucas fontes em inglês em justiça e segurança (quase sem Reuters/AP/Guardian); faltam links oficiais de dívida (Economía/BCRA); faltam registros 2016–2022; alguns registros usam datas aproximadas (ver `flag`s: Osprera, ação em NY, bônus etc.).
 - Registros sensíveis a revisar com olho editorial: causas judiciais ($LIBRA sobreseída, ANDIS, Espert, Adorni).

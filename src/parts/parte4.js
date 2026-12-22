@@ -288,5 +288,108 @@ module.exports = [
       { t: "Tiempo Argentino — Reforma educativa del Gobierno: un país sin escuelas", u: "https://www.tiempoar.com.ar/ta_article/reforma-educativa-del-gobierno-un-pais-sin-escuelas/" },
       { t: "Cronista — Cambian los colegios para siempre: cómo funcionarían los vales que propone Milei", u: "https://www.cronista.com/economia-politica/cambian-los-colegios-para-siempre-como-funcionarian-los-vales-que-propone-javier-milei-para-todas-las-escuelas-del-pais" }
     ]
+  },,
+  {
+    year: 2026,
+    date: "1 de octubre de 2026",
+    sort: "2026-10-01",
+    cat: "educacion",
+    title: "El gasto nacional en educación cae a 0,77% del PIB, el más bajo en 20 años",
+    body: "Según las estimaciones que publicó Infobae, el Estado nacional invertirá en 2026 el equivalente a 0,77% del PIB en educación, contra 1,42% en 2023. Es una caída real de 47,3% y el nivel más bajo de las últimas dos décadas.",
+    flag: "Es una estimación de cierre para 2026, no gasto ejecutado. La comparación de 20 años es de Infobae. Cuenta solo el gasto de la Nación: las provincias financian la mayor parte de la educación.",
+    sources: [
+      {
+        t: "Infobae — El Estado nacional invertirá el 0,77% del PBI en educación en 2026, la cifra más baja de los últimos 20 años",
+        u: "https://infobae.com/educacion/2026/10/01/el-estado-nacional-invertira-el-077-del-pbi-en-educacion-en-2026-es-la-cifra-mas-baja-de-los-ultimos-20-anos/"
+      },
+      {
+        t: "Argentinos por la Educación — Presupuesto educativo nacional 2027 (PDF)",
+        u: "https://argentinosporlaeducacion.org/wp-content/uploads/2026/09/Presupuesto-2027-2.pdf"
+      },
+      {
+        t: "El Litoral — La inversión educativa crecería 5,6%, pero seguiría 44% por debajo de 2023",
+        u: "https://www.ellitoral.com/educacion/presupuesto2027-argentinosporlaeducacion-proyectofinanciamientoeducativo_0_rdaAMzb6fY.html"
+      }
+    ]
   },
+  {
+    year: 2026,
+    date: "8 de septiembre de 2026",
+    sort: "2026-09-08",
+    cat: "educacion",
+    title: "PISA 2025: el 76% de los alumnos argentinos no alcanza el nivel básico en matemática",
+    body: "La Argentina obtuvo 367 puntos en matemática en las pruebas PISA 2025, contra 378 en 2022. El 76% de los estudiantes quedó por debajo del nivel básico y el país se ubicó en el puesto 75 de 91.",
+    flag: "Los resultados reflejan años de escolaridad anteriores y los efectos de la pandemia: no se pueden atribuir solo a este Gobierno.",
+    sources: [
+      {
+        t: "La Nación — Pruebas PISA 2025: la Argentina vuelve a caer en todas las materias y es el peor dato en casi dos décadas",
+        u: "https://www.lanacion.com.ar/sociedad/pruebas-pisa-2025-la-argentina-vuelve-a-caer-y-menos-del-8-de-los-alumnos-alcanza-el-nivel-basico-en-nid08092026/"
+      },
+      {
+        t: "Buenos Aires Herald — Argentine education in the spotlight: 8 in 10 lack basic math skills",
+        u: "https://buenosairesherald.com/society/argentine-education-in-the-spotlight-8-in-10-lack-basic-math-skills"
+      },
+      {
+        t: "Perfil — PISA 2025: Argentina obtuvo sus peores resultados en Matemática",
+        u: "https://www.perfil.com/noticias/educacion/pisa-2025-argentina-obtuvo-sus-peores-resultados-en-matematica.phtml"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "21 de diciembre de 2026",
+    sort: "2026-12-21",
+    cat: "educacion",
+    title: "Los docentes universitarios perdieron un cuarto de su poder adquisitivo",
+    body: "El salario real de los docentes universitarios cayó 24,8% entre noviembre de 2023 y noviembre de 2026, según datos gremiales. El mismo relevamiento calcula que el presupuesto universitario bajó 22,1% en términos reales frente a 2023.",
+    flag: "Las cifras son de organizaciones gremiales del sector, no del Gobierno.",
+    sources: [
+      {
+        t: "El Resaltador — Los salarios docentes universitarios perdieron un cuarto de poder adquisitivo con Milei",
+        u: "https://elresaltador.com.ar/los-salarios-docentes-universitarios-perdieron-un-cuarto-de-poder-adquisitivo-con-milei/"
+      },
+      {
+        t: "Perfil — El presupuesto universitario para 2026 será el más bajo en dos décadas",
+        u: "https://www.perfil.com/noticias/economia/el-presupuesto-universitario-para-2026-sera-el-mas-bajo-en-dos-decadas.phtml"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "10 de septiembre de 2026",
+    sort: "2026-09-10",
+    cat: "educacion",
+    title: "Los suicidios subieron 22,6% en 2025 y marcaron un récord en la serie",
+    body: "Según el Sistema Nacional de Información Criminal, en 2025 hubo 5.209 suicidios en la Argentina, contra 4.249 en 2024, una tasa de 11,8 cada 100.000 habitantes. El dato reavivó el reclamo para tratar en el Congreso los proyectos de prevención.",
+    flag: "No hay una causa atribuida al Gobierno. Las estadísticas de Salud registran un total distinto para 2024. Si vos o alguien cercano está pasando un momento difícil: 135 (línea gratuita) o 0800 345 1435 desde todo el país.",
+    sources: [
+      {
+        t: "Parlamentario — Prevención del suicidio: datos que alarman y más de 20 proyectos en el Congreso",
+        u: "https://www.parlamentario.com/2026/09/10/prevencion-del-suicidio-datos-que-alarman-y-mas-de-20-proyectos-en-el-congreso-a-la-espera-de-ser-tratados/"
+      },
+      {
+        t: "Centro de Asistencia al Suicida — Línea de prevención del suicidio",
+        u: "https://www.asistenciaalsuicida.org.ar/"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "10 de diciembre de 2026",
+    sort: "2026-12-10",
+    cat: "jubilados",
+    title: "La jubilación mínima con bono perdió 19,4% de poder de compra",
+    body: "Según cálculos de CEPA y MATE, la jubilación mínima con bono quedó entre agosto y octubre de 2026 un 19,4% por debajo del promedio de septiembre a noviembre de 2023. El bono está congelado en $70.000 desde marzo de 2024; sin contarlo, la caída es de 1,4%.",
+    flag: "La magnitud depende de la base de comparación: Chequeado calculó una pérdida de 9,5% frente a noviembre de 2023.",
+    sources: [
+      {
+        t: "Minuto Uno — En tres años, el gobierno de Javier Milei redujo 20% el poder adquisitivo de las jubilaciones, bono incluido",
+        u: "https://www.minutouno.com/economia/en-tres-anos-el-gobierno-javier-milei-redujo-20-el-poder-adquisitivo-las-jubilaciones-bono-incluido-n6353925"
+      },
+      {
+        t: "Chequeado — Las promesas incumplidas o demoradas de Javier Milei a 1 año de finalizar su mandato",
+        u: "https://chequeado.com/ultimas-noticias/las-promesas-incumplidas-o-demoradas-de-javier-milei-a-1-ano-de-finalizar-su-mandato/"
+      }
+    ]
+  }
 ];

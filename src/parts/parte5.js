@@ -362,5 +362,20 @@ module.exports = [
       { t: "Perfil — Milei volvió a insultar a los periodistas tras un posteo contra Maru Duffard: “decirles que son basuras corruptas es poco”", u: "https://www.perfil.com/noticias/politica/milei-volvio-a-insultar-a-los-periodistas-tras-un-posteo-contra-maru-duffard-decirles-que-son-basuras-corruptas-es-poco.phtml" },
       { t: "Perfil — Milei: el desprecio a los periodistas y Adorni como rehén", u: "https://perfil.com/opinion/milei-el-desprecio-a-los-periodistas-y-adorni-como-rehen-aEvSA8w5Iwr0" }
     ]
+  },
+  {
+    year: 2026,
+    date: "16 de diciembre de 2026",
+    sort: "2026-12-16",
+    cat: "elecciones",
+    title: "El Congreso suspendió las PASO de 2027 y quitó el debate presidencial obligatorio antes de la primera vuelta",
+    body: "Diputados sancionó por 139 a 113 la reforma electoral que envió el Poder Ejecutivo, ya aprobada por el Senado. Las primarias quedan suspendidas en 2027 y el debate obligatorio se mantiene solo en caso de balotaje. El Gobierno defendió la suspensión de las PASO por el ahorro, que el jefe de Gabinete Diego Santilli estimó en 200 millones de dólares. La oposición acusa a Milei de querer evitar el debate, y la diputada Myriam Bregman preguntó: si no tiene miedo, ¿por qué quiere sacarlo?",
+    flag: "Las PASO se suspenden solo para 2027: no quedan eliminadas. La intención de desarticular a la oposición o de evitar el debate es una acusación opositora. La cifra de ahorro es oficial y la oposición la cuestiona. No encontramos todavía la promulgación.",
+    sources: [
+      { t: "Parlamentario — Diputados: se sancionó la reforma electoral con la suspensión de las PASO en 2027", u: "https://www.parlamentario.com/2026/12/16/diputados-se-sanciono-la-reforma-electoral-con-la-suspension-de-las-paso-en-2027/" },
+      { t: "Infobae — Sin PASO ni veda, modificaciones en el financiamiento y en el debate: los cambios clave de la reforma", u: "https://www.infobae.com/politica/2026/12/16/sin-paso-ni-veda-modificaciones-en-el-financiamiento-y-en-el-debate-los-cambios-clave-que-se-aprobaron-con-la-reforma-electoral/" },
+      { t: "Infobae — El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá la reelección de Milei", u: "https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/" },
+      { t: "El Cronista — Reforma electoral: Myriam Bregman apuntó contra Javier Milei y lo desafió a un debate", u: "https://www.cronista.com/economia-politica/reforma-electoral-myriam-bregman-apunto-contra-javier-milei-y-lo-desafio-a-un-debate-si-no-estas-asustadito/" }
+    ]
   }
 ];
