@@ -1,0 +1,22 @@
+{
+  "name": "Mileimiente",
+  "short_name": "Mileimiente",
+  "description": "133 registros sobre Javier Milei y su gobierno, de 2020 a 2026: $LIBRA, ANDIS, Espert, promesas económicas, FMI, jubilados, discapacidad, universidades, prensa y política exterior — cada uno con el link a la fuente original.",
+  "lang": "es-AR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#111316",
+  "theme_color": "#111316",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mileimiente.com/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mileimiente.com/og-image.png</image:loc>
+      <image:title>Mileimiente</image:title>
+      <image:caption>Nada de esto es inventado. Chequeá la fuente.</image:caption>
+    </image:image>
+  </url>
+</urlset>
