@@ -391,5 +391,36 @@ module.exports = [
         u: "https://chequeado.com/ultimas-noticias/las-promesas-incumplidas-o-demoradas-de-javier-milei-a-1-ano-de-finalizar-su-mandato/"
       }
     ]
+  },
+  {
+    year: 2026,
+    date: "23 de diciembre de 2026",
+    sort: "2026-12-23",
+    cat: "jubilados",
+    title: "“A los jubilados no se les pega”: Milei negó la represión, pero en 2025 la CPM contó 155 jubilados heridos",
+    body: "En la entrevista con Pedro Rosemblat, el Presidente dijo que es falso que se golpee a los jubilados, que las protestas estaban infiltradas y que muchas fotos están armadas. La Comisión Provincial por la Memoria (CPM) registró 155 jubilados heridos en manifestaciones en 2025, contra 42 en 2024. En total contó 1.369 heridos y 165 detenidos ese año, con represión en 34 de las 79 marchas monitoreadas. En una sola marcha de febrero de 2026 reportó más de 35 heridos.",
+    quote: {
+      t: "Eso es falso. A los jubilados no se les pega.",
+      c: "Javier Milei, entrevista en Gelatina, 23 de diciembre de 2026 (según Perfil)"
+    },
+    flag: "En las marchas también participan personas que no son jubiladas y hubo enfrentamientos. No encontramos pruebas de lo dicho sobre infiltrados extranjeros y fotos armadas. No hallamos un balance consolidado de la CPM para 2026.",
+    sources: [
+      {
+        t: "Perfil — “A los jubilados no se les pega”: Milei negó la represión y habló de infiltrados extranjeros en las marchas",
+        u: "https://www.perfil.com/politica/a-los-jubilados-no-se-les-pega-milei-nego-la-represion-y-hablo-de-infiltrados-extranjeros-en-las-marchas-au4G30Z4qF5B"
+      },
+      {
+        t: "elDiarioAR — Se duplicó la represión en 2025: más violencia estatal, espionaje ilegal y armas prohibidas en protestas",
+        u: "https://www.eldiarioar.com/politica/duplico-represion-2025-violencia-estatal-espionaje-ilegal-armas-prohibidas-protestas_1_12902407.html"
+      },
+      {
+        t: "DIB — Milei reprimió casi la mitad de las manifestaciones del 2025, según la Comisión Provincial por la Memoria",
+        u: "https://dib.com.ar/politica/milei-reprimio-casi-la-mitad-las-manifestaciones-del-2025-segun-la-comision-provincial-la-memoria-n50014"
+      },
+      {
+        t: "lavaca — La debilidad de la fuerza (marcha de jubilados de febrero de 2026)",
+        u: "https://lavaca.org/marcha-de-jubilados/represion-policial-contra-jubilados-la-debilidad-de-la-fuerza/"
+      }
+    ]
   }
 ];
