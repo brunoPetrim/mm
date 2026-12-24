@@ -641,5 +641,58 @@ module.exports = [
         u: "https://www.politicargentina.com/notas/202406/58763-guerra-de-espionaje-ilegal-el-triunfo-de-santiago-caputo-con-stiuso-y-la-vuelta-de-los-malos-a-la-afi-de-milei-segun-pagni.html"
       }
     ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "dichos",
+    title: "Milei se burló de la izquierda con gestos de llanto desde un palco del Congreso",
+    body: "Tras la aprobación del Presupuesto 2027 y del Súper RIGI, el Presidente, que estaba en un palco junto a Karina Milei, señaló a diputados de la izquierda como Myriam Bregman y Nicolás del Caño y se refregó los ojos imitando un llanto. Legisladores del peronismo y del Frente de Izquierda dejaron sus bancas en protesta. El socialista Esteban Paulón lo calificó de “show patético”.",
+    sources: [
+      {
+        t: "Diario Río Negro — Diputados sesiona: el minuto a minuto del Presupuesto 2027 y el Súper RIGI",
+        u: "https://rionegro.com.ar/politica/en-vivo-diputados-sesiona-este-martes-22-el-minuto-a-minuto-y-los-proyectos-a-tratar-4844904"
+      },
+      {
+        t: "Minuto Uno — Papelón en Diputados: Javier Milei se burló de la oposición con gestos de llanto",
+        u: "https://www.minutouno.com/politica/papelon-diputados-javier-milei-se-burlo-la-oposicion-gestos-llanto-n6358864"
+      },
+      {
+        t: "Buenos Aires Times — Congress backs 'Super RIGI' tax breaks (foto del gesto)",
+        u: "https://batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml"
+      },
+      {
+        t: "The Clinic — Las muecas y burlas de Javier Milei contra la oposición en pleno Congreso argentino",
+        u: "https://www.theclinic.cl/2026/12/23/las-muecas-y-burlas-de-javier-milei-contra-la-oposicion-en-pleno-congreso-argentino/"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "20 de diciembre de 2026",
+    sort: "2026-12-20",
+    cat: "prensa",
+    title: "Milei difundió una noticia falsa: que Lula prohibió las transferencias bancarias de noche y los fines de semana",
+    body: "El Presidente reposteó con un “UPs!” una publicación de la diputada libertaria Juliana Santillán según la cual en Brasil el Gobierno determina en qué horario se puede usar el propio dinero, con una imagen de La Derecha Diario que decía que Lula había prohibido las transferencias. No es así: la Resolución 639 del Banco Central de Brasil no prohíbe transferir. Limita a R$ 7.000 para personas, y R$ 30.000 para empresas, el uso inmediato del dinero recibido de noche, en fines de semana o feriados, como medida contra las estafas.",
+    flag: "El saldo que ya estaba en la cuenta no se bloquea y el excedente queda disponible el siguiente día hábil. La norma es obligatoria desde el 1 de marzo de 2027. No encontramos verificaciones de medios argentinos.",
+    sources: [
+      {
+        t: "Brasil de Fato — Presidente da Argentina, Javier Milei espalha fake news sobre regra do BC (en portugués)",
+        u: "https://www.brasildefato.com.br/2026/12/21/presidente-da-argentina-javier-milei-espalha-fake-news-sobre-regra-do-bc-que-limita-uso-de-dinheiro-recebido-a-noite/"
+      },
+      {
+        t: "TV Sim Brasil — BC não proibiu transferência à noite, diz post de Milei (en portugués)",
+        u: "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/20/bc-nao-proibiu-transferencia-noite-post-milei"
+      },
+      {
+        t: "Exame — BC proibiu Pix à noite e no fim de semana? Veja o que a nova regra realmente diz (en portugués)",
+        u: "https://exame.com/invest/minhas-financas/bc-proibiu-pix-a-noite-e-no-fim-de-semana-veja-o-que-a-nova-regra-realmente-diz/"
+      },
+      {
+        t: "Rio Times — Milei Shares False Claim on Brazil Bank Rule",
+        u: "https://www.riotimesonline.com/milei-false-claim-brazil-bank-transfer-rule"
+      }
+    ]
   }
 ];

@@ -426,5 +426,58 @@ module.exports = [
         u: "https://chequeado.com/el-explicador/nuevo-acuerdo-con-el-fmi-la-argentina-firmo-28-programas-desde-su-ingreso-al-organismo-en-1956/"
       }
     ]
+  },
+  {
+    year: 2026,
+    date: "23 de diciembre de 2026",
+    sort: "2026-12-23",
+    cat: "exterior",
+    title: "Milei volvió a elogiar a Thatcher, la premier británica de la guerra de Malvinas: “Un trabajo extraordinario”",
+    body: "En la entrevista con Pedro Rosemblat en el canal Gelatina, Milei sostuvo que el trabajo de Margaret Thatcher sobre la economía inglesa sigue siendo extraordinario. Rosemblat la calificó de criminal de guerra y el Presidente respondió que hay que separar lo económico de lo político. También afirmó que nadie en la historia argentina hizo tanto por recuperar las islas como su gobierno.",
+    quote: {
+      t: "El trabajo que hizo Margaret Thatcher en poner en línea a la economía inglesa del desastre que venía, sigue siendo un trabajo extraordinario.",
+      c: "Javier Milei, entrevista en Gelatina, 23 de diciembre de 2026 (según Infobae)"
+    },
+    flag: "El elogio se refirió a la política económica, no a su actuación en 1982, según aclaró Milei. En la guerra murieron 649 argentinos.",
+    sources: [
+      {
+        t: "Infobae — Jubilados, los casos LIBRA y ANDIS, Malvinas y un áspero cierre: lo que dejó la entrevista de Pedro Rosemblat a Javier Milei",
+        u: "https://www.infobae.com/politica/2026/12/23/entrevista-a-milei-de-pedro-rosemblat-en-vivo-a-que-hora-es-como-verla-y-que-temas-abordara/"
+      },
+      {
+        t: "Cadena 3 — Milei defendió su gestión ante Rosemblat: jubilados, LIBRA, Malvinas, Israel y el cruce por Lali",
+        u: "https://www.cadena3.com/noticia/politica-y-economia/milei-sobre-malvinas-el-alineamiento-con-estados-unidos-va-a-permitir-que-las-recuperemos_624434"
+      },
+      {
+        t: "Argentina.gob.ar — Héroes de Malvinas: 2 de abril, Día del Veterano y de los Caídos",
+        u: "https://www.argentina.gob.ar/noticias/heroes-de-malvinas-2-de-abril-dia-nacional-del-veterano-y-de-los-caidos-en-la-guerra-de"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "23 de diciembre de 2026",
+    sort: "2026-12-23",
+    cat: "exterior",
+    title: "Milei admitió que se equivocó sobre la autodeterminación de los isleños de Malvinas",
+    body: "En la entrevista con Pedro Rosemblat, consultado por su planteo anterior sobre los habitantes de las islas, el Presidente dijo que se había equivocado y que corrigió su postura. En el acto del 2 de abril de 2025 había dicho que anhelaba que los malvinenses decidieran “votar con los pies” por la Argentina, lo que fue interpretado como un aval a la autodeterminación.",
+    quote: {
+      t: "Me equivoqué, me equivoqué y lo corregí. Las Malvinas son argentinas. Y lo que opinen los kelpers no nos importa.",
+      c: "Javier Milei, entrevista en Gelatina, 23 de diciembre de 2026 (según Cadena 3)"
+    },
+    sources: [
+      {
+        t: "Cadena 3 — Milei defendió su gestión ante Rosemblat: jubilados, LIBRA, Malvinas, Israel y el cruce por Lali",
+        u: "https://www.cadena3.com/noticia/politica-y-economia/milei-sobre-malvinas-el-alineamiento-con-estados-unidos-va-a-permitir-que-las-recuperemos_624434"
+      },
+      {
+        t: "MDZ — Javier Milei, sobre Malvinas: “Me equivoqué con lo de la autodeterminación de los kelpers”",
+        u: "https://www.mdzol.com/politica/2026/12/23/javier-milei-sobre-malvinas-me-equivoque-con-lo-de-la-autodeterminacion-de-los-kelpers-2004318.html"
+      },
+      {
+        t: "Escenario Mundial — Milei propuso que los habitantes de las Malvinas puedan optar por ser argentinos (2025)",
+        u: "https://www.escenariomundial.com/2025/04/02/javier-milei-propuso-que-los-habitantes-de-las-islas-malvinas-puedan-optar-por-ser-argentinos-reconociendo-el-derecho-a-la-autodeterminacion-de-los-kelpers/"
+      }
+    ]
   }
 ];

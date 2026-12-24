@@ -456,5 +456,70 @@ module.exports = [
         u: "https://www.ellitoral.com/economia/indec-capacidadinstalada-industriaargentina-actividad-fabril-ahora-hoy-argentina_0_1HLAoTV2Cp.html"
       }
     ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "economia",
+    title: "AySA pasó a manos privadas: el Gobierno vendió el 90% de la empresa de agua y cloacas por US$ 340,2 millones",
+    body: "El 22 de diciembre se concretó el traspaso a un consorcio integrado por Rowing, Arcos Saneamento, PHX Aqua y Transclor, con una concesión de 30 años prorrogable por 10. AySA presta agua potable a 10,7 millones de personas y cloacas a 9,1 millones en el área metropolitana de Buenos Aires; el 10% restante queda en manos de los trabajadores. El Gobierno sostiene que la empresa recibió más de US$ 13.400 millones del Tesoro entre 2006 y 2023 sin universalizar el servicio.",
+    flag: "No se privatizó el agua de todo el país, sino la empresa que da el servicio en el área metropolitana. Según Perfil, en el primer ciclo las tarifas no deberían subir por encima de la inflación, salvo excepciones del contrato, lo que no implica congelamiento. En 2025, el gremio de AySA (SGBATOS) rechazó despidos y recortes de derechos laborales.",
+    sources: [
+      {
+        t: "Infobae — El Gobierno completó la privatización de AySA y recibió USD 340 millones",
+        u: "https://www.infobae.com/economia/2026/12/22/el-gobierno-completo-la-privatizacion-de-aysa-y-recibio-usd-340-millones-el-plan-de-inversiones-de-los-nuevos-duenos/"
+      },
+      {
+        t: "Perfil — Tras dos postergaciones, el Gobierno cerró la privatización de AySA por US$ 340 millones",
+        u: "https://www.perfil.com/economia/tras-dos-postergaciones-el-gobierno-cerro-la-privatizacion-de-aysa-por-us-340-millones-aHFck8k50HUb"
+      },
+      {
+        t: "Ecos365 — Claves de la privatización de AySA: cómo se reconfigura el negocio de la infraestructura",
+        u: "https://www.rosario3.com/ecos365/noticias/claves-de-la-privatizacion-de-aysa-como-se-reconfigura-el-negocio-de-la-infraestructura-20261215-0006.html"
+      },
+      {
+        t: "iProfesional — Privatización de AySA: rechazan despidos y recorte de las condiciones laborales",
+        u: "https://www.iprofesional.com/economia/433610-gremio-no-aceptara-despidos-y-ajustes-laborales-por-la-privatizacion-de-aysa"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "23 de diciembre de 2026",
+    sort: "2026-12-23",
+    cat: "economia",
+    title: "La inversión privada se desplomó 16,8% desde comienzos de 2025, la mayor caída en dos décadas",
+    body: "Según datos del INDEC analizados por Buenos Aires Herald, la inversión privada cayó 16,8% desestacionalizada entre el primer trimestre de 2025 y el tercero de 2026. La baja le restó 3,4 puntos al PIB, casi el doble que en la contracción de 2013-2014. Las economistas consultadas apuntan, entre otras causas, al ajuste de la obra pública, la caída de la industria y la construcción y un consumo más débil.",
+    flag: "Las causas y las proyecciones son de analistas, no del INDEC, y la nota no incluye respuesta del Gobierno. La misma nota recoge una caída de 11% en 2026, una medición distinta. El RIGI aparece como la excepción que todavía podría crecer.",
+    sources: [
+      {
+        t: "Buenos Aires Herald — Argentina's private investment plunge: What to expect in 2027",
+        u: "https://buenosairesherald.com/economics/argentinas-private-investment-plunge-what-to-expect-in-2027"
+      },
+      {
+        t: "DolarHoy — El INDEC confirmó la recesión técnica: el PBI cayó 1,6% y la inversión se desplomó 11,3%",
+        u: "https://dolarhoy.com/economia/el-indec-confirmo-la-recesion-tecnica-el-pbi-cayo-1-6-y-la-inversion-se-desplomo-11-3-2026121711240"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "economia",
+    title: "El Congreso aprobó el Presupuesto 2027 y el “Súper RIGI”, con beneficios fiscales para inversiones desde US$ 1.000 millones",
+    body: "Diputados convirtió en ley el Súper RIGI por 134 votos a 96 y 5 abstenciones: da incentivos a proyectos en industrias nuevas, como centros de datos de inteligencia artificial, semiconductores y baterías de litio. También aprobó el Presupuesto 2027 por 144 a 6, con 85 abstenciones, que prevé superávit fiscal, un crecimiento de 4% y una inflación anual de 18%. El Gobierno busca convertir al país en un polo de inteligencia artificial.",
+    flag: "Las cifras del Presupuesto son proyecciones. Opositores y ambientalistas cuestionan las concesiones a los inversores y el consumo de agua y energía de los centros de datos.",
+    sources: [
+      {
+        t: "Buenos Aires Times — Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
+        u: "https://batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml"
+      },
+      {
+        t: "Diario Río Negro — Diputados aprobó el Súper RIGI, Presupuesto 2027 y la ley contra el juego ilegal",
+        u: "https://rionegro.com.ar/politica/en-vivo-diputados-sesiona-este-martes-22-el-minuto-a-minuto-y-los-proyectos-a-tratar-4844904"
+      }
+    ]
   }
 ];
