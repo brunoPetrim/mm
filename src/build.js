@@ -77,7 +77,7 @@ const t = {
   desc: `${N} registros sobre Javier Milei y su gobierno, de ${YEAR_MIN} a ${YEAR_MAX}: $LIBRA, ANDIS, Espert, promesas económicas, FMI, jubilados, discapacidad, universidades, prensa y política exterior — cada uno con el link a la fuente original.`,
   shareText: `Milei MIENTE — ${N} registros sobre Javier Milei y su gobierno, cada uno con el link a la fuente. Nada de esto es inventado: chequeá la fuente.`,
   imgAlt: `Milei MIENTE — ${N} registros con fuente sobre Javier Milei, de ${YEAR_MIN} a ${YEAR_MAX}`,
-  ogImage: `${SITE}/og-image.png?v=${N}`,
+  ogImage: `${SITE}/og-image.png?v=${N}-com`,
   keywords: ["Javier Milei","Milei MIENTE","$LIBRA","Karina Milei","ANDIS","Spagnuolo","Espert","Fred Machado","Adorni","FMI","swap Estados Unidos","jubilados","discapacidad","Garrahan","universidades","reforma laboral","DNU 70/2023","Lijo","Corte Suprema","Pablo Grillo","Villarruel","Ficha Limpia","inflación","pobreza INDEC","motosierra","línea de tiempo","chequeo","fuentes"].join(", "),
   newsKeywords: "Javier Milei, $LIBRA, ANDIS, Karina Milei, FMI, Argentina, gobierno",
   ldListName: `Línea de tiempo: Javier Milei, ${YEAR_MIN}–${YEAR_MAX}`,
@@ -506,8 +506,9 @@ fs.writeFileSync(path.join(__dirname, "og-image.html"), `<!DOCTYPE html>
   body::before{content:"";position:absolute;inset:0;
     background:radial-gradient(900px 420px at 50% -10%, rgba(108,180,238,.20), transparent 70%)}
   .rule{width:92px;height:4px;background:#6cb4ee;border-radius:4px;margin-bottom:34px}
-  h1{font-family:Georgia,"Times New Roman",serif;font-size:150px;line-height:.92;
-     letter-spacing:-5px;font-weight:700;margin-bottom:26px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:124px;line-height:.92;
+     letter-spacing:-5px;font-weight:700;margin-bottom:26px;white-space:nowrap}
+  h1 small{font-size:.55em;letter-spacing:-2px;color:#9aa2ab}
   p.tag{font-family:Georgia,"Times New Roman",serif;font-size:44px;line-height:1.22;
      color:#6cb4ee;letter-spacing:-.5px;margin-bottom:40px}
   .foot{display:flex;align-items:center;gap:18px;font-size:23px;font-weight:600;
@@ -517,7 +518,7 @@ fs.writeFileSync(path.join(__dirname, "og-image.html"), `<!DOCTYPE html>
 </style></head>
 <body>
   <div class="rule"></div>
-  <h1>Milei <span style="color:#6cb4ee">MIENTE</span></h1>
+  <h1>Milei<span style="color:#6cb4ee">MIENTE</span><small>.com</small></h1>
   <p class="tag">Nada de esto es inventado.<br>Chequeá la fuente.</p>
   <div class="foot"><span>${N} registros con fuente</span><span class="dot"></span><span>${YEAR_MIN} — ${YEAR_MAX}</span></div>
   <div class="bar"></div>
