@@ -203,6 +203,8 @@
 .plink:hover{color:var(--ink); border-color:var(--line-strong)}
 li.item:target .card{border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft), var(--shadow)}
 li.item[hidden]{display:none}
+.card-actions{display:flex; justify-content:flex-end; margin-top:12px}
+@media print{ .card-actions{display:none} }
 .year-block[hidden]{display:none}
 
 /* ---------- barra de filtros compacta no celular ---------- */

@@ -68,6 +68,7 @@ const t = {
   countSome: ["", " de ", " registros."],
   empty: "Ningún registro coincide con el filtro actual.",
   cardSources: "Fuentes",
+  itemShare: "Compartir noticia", itemShareAria: "Compartir este registro",
   plinkTitle: "Copiar el link directo a este registro",
   backtop: "↑ Volver al inicio",
   toastCopied: "Link copiado.", toastItemCopied: "Link del registro copiado.",
@@ -103,6 +104,9 @@ function card(it) {
      <div class="sources">
       <p class="sources-label">${esc(t.cardSources)}</p>
       <ul>${src}</ul>
+     </div>
+     <div class="card-actions">
+      <button class="sbtn ishare" type="button" aria-label="${esc(t.itemShareAria)}: ${esc(it.title)}">${ICON.native}${esc(t.itemShare)}</button>
      </div>
     </article>
    </li>`;
@@ -247,7 +251,7 @@ ${JSON.stringify(jsonld(), null, 1)}
 <style>
 ${CSS}
 </style>
-<noscript><style>.controls{display:none}.share{display:none}</style></noscript>
+<noscript><style>.controls{display:none}.share,.card-actions{display:none}</style></noscript>
 </head>
 <body>
 
@@ -438,6 +442,21 @@ if(navigator.share){
   });
 }
 
+document.querySelectorAll(".ishare").forEach(function(b){
+  b.addEventListener("click", function(){
+    var li = b.closest("li.item");
+    var title = li.querySelector("h3").textContent;
+    var url = pageUrl() + "#" + li.id;
+    var toClipboard = function(){
+      copy(title + "\\n" + url).then(function(ok){ toast(ok ? T.itemCopied : url); });
+    };
+    if(!navigator.share){ toClipboard(); return; }
+    navigator.share({ title: title, text: title, url: url }).catch(function(e){
+      if(!e || e.name !== "AbortError") toClipboard();
+    });
+  });
+});
+
 document.querySelectorAll(".plink").forEach(function(a){
   a.addEventListener("click", function(e){
     e.preventDefault();
@@ -449,16 +468,21 @@ document.querySelectorAll(".plink").forEach(function(a){
 
 function revealHash(){
   if(!location.hash || location.hash.length < 2) return;
-  var el = null;
-  try{ el = document.querySelector(location.hash); }catch(e){}
-  if(el && el.hidden){
+  var el = document.getElementById(location.hash.slice(1));
+  if(!el) return;
+  if(el.hidden){
     active.clear(); qEl.value = "";
     chipsBox.querySelectorAll(".chip").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
     apply();
-    el.scrollIntoView({ block: "center" });
   }
+  /* deja la noticia debajo de la barra de filtros, que queda fija arriba */
+  var bar = document.querySelector(".controls");
+  var h = getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0;
+  el.style.scrollMarginTop = (h + 12) + "px";
+  el.scrollIntoView({ block: "start" });
 }
 window.addEventListener("hashchange", revealHash);
+window.addEventListener("load", revealHash);
 
 apply();
 revealHash();
