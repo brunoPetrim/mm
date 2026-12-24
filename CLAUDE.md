@@ -12,6 +12,8 @@ Site estático em **espanhol argentino (rioplatense)**: linha do tempo de episó
 - `src/timeline-data.js` — categorias (`CATS`: label + cor clara/escura) e união automática de `parts/parte*.js`.
 - `src/styles.css` — estilo (acento azul-celeste; cores de categoria são geradas pelo build).
 - `src/build.js` — gerador. Valida: categoria existente, ao menos 1 fonte, URL http(s). Gera `index.html`, `robots.txt`, `sitemap.xml`, `favicon.svg`, `site.webmanifest`, `CNAME`, `.nojekyll`, `src/og-image.html`.
+- `src/pages.js` — gera uma página por registro em `n/<slug>/` (GERADAS; só para busca, entram no sitemap). O `index.html` não linka para elas.
+- `src/slugs.json` — endereços fixos dessas páginas; vai para o repositório, não apagar.
 - `og-image.png` e `apple-touch-icon.png` — rasterizados com Edge headless a partir de `src/og-image.html` e `src/icon.html`. Refazer o `og-image.png` quando a contagem de registros mudar:
   `"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless=new --disable-gpu --hide-scrollbars --window-size=1200,630 --screenshot="C:/dev/mm/og-image.png" "file:///C:/dev/mm/src/og-image.html"`
 - `index.html` e demais arquivos na raiz são GERADOS: não editar à mão.

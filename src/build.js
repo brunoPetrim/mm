@@ -3,7 +3,7 @@
 
    Lee    src/timeline-data.js (+ src/parts/*.js) y src/styles.css
    Escribe index.html, robots.txt, sitemap.xml, favicon.svg, site.webmanifest,
-           .nojekyll, CNAME  y  src/og-image.html (fuente de la imagen de compartir)
+           .nojekyll, CNAME, n/<slug>/ (ver src/pages.js)  y  src/og-image.html
    ------------------------------------------------------------------ */
 const fs = require("fs");
 const path = require("path");
@@ -525,6 +525,9 @@ fs.writeFileSync(path.join(__dirname, "og-image.html"), `<!DOCTYPE html>
 </body></html>
 `, "utf8");
 
+/* ---------- una página por registro (buscadores) ---------- */
+const pageUrls = require("./pages.js")(items, { ROOT, CSS, CATS, t, SITE, UPDATED, ICON, esc, norm });
+
 /* ---------- robots.txt ---------- */
 fs.writeFileSync(path.join(ROOT, "robots.txt"),
 `User-agent: *
@@ -567,6 +570,10 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"),
       <image:caption>Nada de esto es inventado. Chequeá la fuente.</image:caption>
     </image:image>
   </url>
+${pageUrls.map(u => `  <url>
+    <loc>${u}</loc>
+    <lastmod>${UPDATED}</lastmod>
+  </url>`).join("\n")}
 </urlset>
 `, "utf8");
 
@@ -595,4 +602,5 @@ fs.writeFileSync(path.join(ROOT, "CNAME"), "mileimiente.com\n", "utf8");
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "", "utf8");
 
 console.log(`index.html (es-AR): ${N} registros, ${years.length} años (${YEAR_MIN}–${YEAR_MAX})`);
+console.log(`n/: ${pageUrls.length} páginas de registro`);
 console.log("también: robots.txt, sitemap.xml, favicon.svg, site.webmanifest, CNAME, .nojekyll, src/og-image.html");
