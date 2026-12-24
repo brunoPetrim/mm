@@ -22,6 +22,7 @@ Site estático em **espanhol argentino (rioplatense)**: linha do tempo de episó
 1. Editar/adicionar registros em `src/parts/*.js`.
 2. Atualizar `UPDATED` e `UPDATED_LABEL` no topo de `src/build.js`.
 3. `node src/build.js` → conferir a contagem → refazer `og-image.png` se mudou.
+   - **Regra geral:** toda notícia nova ganha a sua página em `n/<slug>/` e entra no `sitemap.xml`. O build faz isso sozinho: conferir que o número de páginas é igual ao de registros. O compartilhamento no `index.html` continua com âncora (`#`), sem apontar para `n/`.
 4. **O Claude nunca faz commit nem push.** Isso é sempre feito pelo Bruno; não executar e não oferecer.
 
 ## Formato de registro

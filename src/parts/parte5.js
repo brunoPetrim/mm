@@ -694,5 +694,28 @@ module.exports = [
         u: "https://www.riotimesonline.com/milei-false-claim-brazil-bank-transfer-rule"
       }
     ]
+  },
+  {
+    year: 2026,
+    date: "23 de diciembre de 2026",
+    sort: "2026-12-23",
+    cat: "dichos",
+    title: "Chequeado desmintió a Milei: no deportó 10.000 personas ni duplicó los ingresos de los jubilados",
+    body: "Chequeado revisó ocho frases de la entrevista con Pedro Rosemblat. Es falso que se deportara a 10.000 personas en 2025: Migraciones registra 772 expulsados por delitos. También es falso que los jubilados tengan el doble de ingresos: en términos reales, el haber mínimo está 10,9% por debajo del de noviembre de 2023 y los haberes superiores, 10% arriba. Calificó como engañosas la comparación de pobreza del 57% al 32% y la cifra de 12 millones de personas que salieron de la pobreza, y como exagerada la mejora de “hasta el 70%” en Lengua.",
+    quote: {
+      t: "Deportamos 10 mil personas el año pasado.",
+      c: "Javier Milei, entrevista en Gelatina, 23 de diciembre de 2026 (según Chequeado)"
+    },
+    flag: "No todo fue falso: Chequeado dio por verdadero que había 70% de chicos pobres (medición multidimensional de Unicef) y, con salvedades, que la canasta alimentaria bajó 0,5% en noviembre. El déficit de 15 puntos del PIB quedó como discutible.",
+    sources: [
+      {
+        t: "Chequeado — Chequeo a Milei en Gelatina: qué es verdadero, falso o engañoso de la entrevista con Rosemblat",
+        u: "https://chequeado.com/ultimas-noticias/chequeo-a-milei-en-gelatina-que-es-verdadero-falso-o-enganoso-de-la-entrevista-con-rosemblat/"
+      },
+      {
+        t: "Nuevos Papeles — Chequearon a Milei tras la entrevista con Rosemblat: un dato falso sobre deportaciones y otro engañoso sobre pobreza",
+        u: "https://nuevospapeles.com/nota/chequearon-a-milei-tras-la-entrevista-con-rosemblat-un-dato-falso-sobre-deportaciones-y-otro-enganoso-sobre-pobreza/"
+      }
+    ]
   }
 ];

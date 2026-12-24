@@ -312,5 +312,55 @@ module.exports = [
       { t: "El Destape — Causa Adorni: se definió el juez que quedó a cargo de la investigación por presunta evasión fiscal", u: "https://www.eldestapeweb.com/politica/causa-adorni-definio-juez-quedo-cargo-investigacion-presunta-evasion-fiscal-20261221124020" },
       { t: "Conclusión — Causa Adorni: Lijo resolvió que deje de ser investigado por enriquecimiento ilícito y se analice posible evasión impositiva", u: "https://conclusion.com.ar/politica/causa-adorni-lijo-resolvio-que-deje-de-ser-investigado-por-enriquecimiento-ilicito-y-se-analice-posible-evasion-impositiva/12/2026" }
     ]
+  },
+  {
+    year: 2026,
+    date: "24 de diciembre de 2026",
+    sort: "2026-12-24",
+    cat: "libra",
+    title: "“Me comprometí a hacer un posteo y lo hice”: la frase de Milei sobre $LIBRA llegó a la PIA",
+    body: "En la entrevista con Pedro Rosemblat, grabada el 23 de diciembre, Milei dijo que se había comprometido a hacer el posteo y mencionó haber hablado con Hayden Davis y Mauricio Novelli. También negó haber recibido dinero y sostuvo que no hubo delito. Al día siguiente, el abogado denunciante Gregorio Dalbón llevó esos dichos a la Procuraduría de Investigaciones Administrativas (PIA): pidió una investigación preliminar, la grabación sin editar y el testimonio de Rosemblat.",
+    quote: {
+      t: "Yo me comprometí a hacer un posteo y lo hice.",
+      c: "Javier Milei, entrevista en Gelatina, 23 de diciembre de 2026 (según Infobae)"
+    },
+    flag: "No es una confesión judicial y la PIA todavía no resolvió el pedido. Milei y Karina Milei fueron sobreseídos el 23 de octubre, una decisión que aún no está firme. Según Infobae, reconocer un compromiso previo no configura por sí solo un delito.",
+    sources: [
+      {
+        t: "Infobae — Causa $LIBRA: qué impacto judicial pueden tener las declaraciones de Milei sobre su acuerdo con Novelli y Davis",
+        u: "https://www.infobae.com/judiciales/2026/12/24/causa-libra-que-impacto-judicial-pueden-tener-las-declaraciones-de-milei-sobre-su-acuerdo-con-novelli-y-davis/"
+      },
+      {
+        t: "Minuto Uno — Caso $LIBRA: piden investigar a Javier Milei tras admitir su compromiso para publicar el posteo",
+        u: "https://www.minutouno.com/caso-libra-piden-investigar-javier-milei-admitir-su-compromiso-publicar-el-posteo-n6359471"
+      },
+      {
+        t: "Política Argentina — Las declaraciones de Milei con Rosemblat derivaron en un nuevo pedido de investigación judicial",
+        u: "https://www.politicargentina.com/notas/202612/77896-libra-las-declaraciones-de-milei-con-rosemblat-derivaron-en-un-nuevo-pedido-de-investigacion-judicial.html"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "karina",
+    title: "Imputaron a Adorni y a su esposa por presunta evasión tributaria",
+    body: "La fiscal Gabriela Ruiz Morales imputó en el fuero Penal Económico a Manuel Adorni, exjefe de Gabinete, y a Bettina Angeletti. Se investigan gastos en moneda extranjera por unos US$ 402.500, la mayor parte en efectivo, y una diferencia de $43 millones frente a sus ingresos lícitos entre diciembre de 2023 y junio de 2026. Adorni atribuye parte del dinero a una inversión en bitcoins que mantuvo fuera del sistema bancario.",
+    flag: "Imputación no es condena. El fiscal Gerardo Pollicita concluyó que no había elementos suficientes de enriquecimiento ilícito, pero que subsiste un posible delito tributario. No hay sobreseimiento ni cierre, y la causa de los vuelos privados sigue aparte.",
+    sources: [
+      {
+        t: "El Cronista — Imputaron a Manuel Adorni y a su esposa por presunta evasión tributaria",
+        u: "https://www.cronista.com/economia-politica/imputaron-a-manuel-adorni-y-a-su-esposa-por-presunta-evasion-tributaria/"
+      },
+      {
+        t: "Perfil — Lijo remitió a la Justicia Penal Económica la causa de Adorni y solo lo investigará por presunta evasión fiscal",
+        u: "https://www.perfil.com/politica/el-juez-lijo-remitio-a-la-justicia-penal-economica-la-causa-de-manuel-adorni-y-solo-lo-investigara-por-presunta-evasion-fiscal-agAZW7y3F1BZ"
+      },
+      {
+        t: "Diario Huarpe — Imputaron a Manuel Adorni por presunta evasión tributaria",
+        u: "https://www.diariohuarpe.com/nota/imputaron-a-manuel-adorni-por-presunta-evasion-tributaria-20261222194800"
+      }
+    ]
   }
 ];
