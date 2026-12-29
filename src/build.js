@@ -11,8 +11,8 @@ const { CATS, ITEMS } = require("./timeline-data.js");
 
 const ROOT = path.join(__dirname, "..");
 const SITE = "https://mileimiente.com";   // <= dominio canónico
-const UPDATED = "2026-12-24";
-const UPDATED_LABEL = "24 de diciembre de 2026";
+const UPDATED = "2026-12-29";
+const UPDATED_LABEL = "29 de diciembre de 2026";
 
 /* ---------- helpers ---------- */
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -570,9 +570,9 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"),
       <image:caption>Nada de esto es inventado. Chequeá la fuente.</image:caption>
     </image:image>
   </url>
-${pageUrls.map(u => `  <url>
-    <loc>${u}</loc>
-    <lastmod>${UPDATED}</lastmod>
+${pageUrls.map(p => `  <url>
+    <loc>${p.url}</loc>
+    <lastmod>${p.iso}</lastmod>
   </url>`).join("\n")}
 </urlset>
 `, "utf8");

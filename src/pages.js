@@ -44,7 +44,11 @@ function assignSlugs(items, norm) {
 
 const clip = (s, n) => s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "") + "…";
 
-function page(it, { CATS, t, SITE, UPDATED, ICON, esc }) {
+function page(it, { CATS, t, SITE, ICON, esc }) {
+  /* nada acá depende del total de registros ni de la fecha del build:
+     así, sumar una noticia no reescribe las demás páginas */
+  const image = `${SITE}/og-image.png?v=com`;
+  const imageAlt = "Milei MIENTE — registros con fuente sobre Javier Milei";
   const c = CATS[it.cat];
   const url = `${SITE}/n/${it.slug}/`;
   const desc = clip(it.body, 160);
@@ -55,7 +59,7 @@ function page(it, { CATS, t, SITE, UPDATED, ICON, esc }) {
   const ld = {
     "@context": "https://schema.org", "@type": "Article",
     headline: clip(it.title, 110), description: desc, url, mainEntityOfPage: url,
-    inLanguage: t.lang, image: t.ogImage, dateModified: UPDATED, temporalCoverage: it.iso,
+    inLanguage: t.lang, image, dateModified: it.iso, temporalCoverage: it.iso,
     author: { "@type": "Organization", name: "Milei MIENTE", url: t.href },
     isPartOf: { "@type": "WebSite", "@id": `${SITE}/#website`, url: t.href, name: "Milei MIENTE" },
     citation: it.sources.map(s => s.u)
@@ -77,14 +81,14 @@ ${MARK}
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(it.title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${t.ogImage}">
+<meta property="og:image" content="${image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(t.imgAlt)}">
+<meta property="og:image:alt" content="${esc(imageAlt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(it.title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${t.ogImage}">
+<meta name="twitter:image" content="${image}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
@@ -191,5 +195,5 @@ module.exports = function buildPages(items, ctx) {
     }
   });
 
-  return items.map(it => `${ctx.SITE}/n/${it.slug}/`);
+  return items.map(it => ({ url: `${ctx.SITE}/n/${it.slug}/`, iso: it.iso }));
 };

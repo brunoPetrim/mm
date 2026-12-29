@@ -345,5 +345,186 @@ module.exports = [
       { t: "El Cronista — Golpe a Bullrich: procesan sin prisión preventiva al gendarme que le disparó a Pablo Grillo", u: "https://www.cronista.com/economia-politica/golpe-a-bullrich-procesan-sin-prision-preventiva-al-gendarme-que-le-disparo-al-fotografo-pablo-grillo/" },
       { t: "CPJ — CPJ calls on Argentine authorities to investigate after photographer gravely injured covering protest", u: "https://cpj.org/2025/03/cpj-calls-on-argentine-authorities-to-investigate-after-photographer-gravely-injured-covering-protest/" }
     ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "exterior",
+    title: "Milei celebró el ataque de Estados Unidos a Cuba, condenado por la ONU y varios países",
+    body: "Tras el ataque estadounidense a una instalación militar en La Habana, Milei compartió un mensaje de su asesor Santiago Caputo, que llamaba a destruir el régimen cubano, con una sola palabra: “Excelente”. La Cancillería sostuvo que la Argentina comparte con Estados Unidos el objetivo de un hemisferio seguro, libre y próspero. El secretario general de la ONU, António Guterres, habló de una violación del derecho internacional, y condenaron o rechazaron la acción, entre otros, Brasil, México, Uruguay, China, Rusia y Francia. Colombia respaldó la operación y la Unión Europea pidió contención y diálogo.",
+    sources: [
+      {
+        t: "La Nación — Milei inició otro viaje exprés a Estados Unidos para alinearse con Trump tras el ataque a Cuba",
+        u: "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/"
+      },
+      {
+        t: "Perfil — Lula, Sheinbaum y Carney condenaron el ataque contra Cuba, mientras Milei y Colombia respaldaron a Trump",
+        u: "https://www.perfil.com/internacional/lula-sheinbaum-y-carney-condenaron-el-ataque-contra-cuba-mientras-milei-y-colombia-respaldaron-a-trump-aQ1G01a3T9Yq"
+      },
+      {
+        t: "SWI swissinfo / AFP — Las reacciones internacionales al ataque de Estados Unidos contra Cuba",
+        u: "https://www.swissinfo.ch/spa/las-reacciones-internacionales-al-ataque-de-estados-unidos-contra-cuba/92606995"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "exterior",
+    title: "Con el Litoral inundado, Milei voló a Miami para una cena con Trump",
+    body: "La noche del 28 de diciembre Milei salió hacia Palm Beach para la reunión del “Escudo de las Américas” y una cena con Donald Trump en Mar-a-Lago; La Nación estimó el costo del viaje entre US$250.000 y US$300.000. Ese mismo día, el gobernador bonaerense Axel Kicillof envió ayuda a Santa Fe y Chaco, afectadas por las crecidas, y criticó la respuesta nacional. El Gobierno informó un despliegue de más de 2.000 efectivos federales y de las Fuerzas Armadas en Corrientes, Chaco y Formosa.",
+    sources: [
+      {
+        t: "La Nación — Milei inició otro viaje exprés a Estados Unidos",
+        u: "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/"
+      },
+      {
+        t: "Noticias Argentinas — Kicillof envió ayuda a Santa Fe y Chaco con fuertes críticas a Nación",
+        u: "https://noticiasargentinas.com/sociedad/inundaciones-en-el-litoral--kicillof-envio-ayuda-a-santa-fe-y-chaco-con-fuertes-criticas-a-nacion_a6b32e7c2d32a7efb3f4ce62a"
+      },
+      {
+        t: "Filo.news — Kicillof envía ayuda a Chaco y Santa Fe por las inundaciones y exige fondos a Milei",
+        u: "https://www.filo.news/noticia/2026/12/28/kicillof-envia-ayuda-a-chaco-y-santa-fe-por-las-inundaciones-y-exige-fondos-a-milei"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "economia",
+    title: "Inundaciones: 15 obras hídricas frenadas y el 85,5% del fondo específico invertido en letras del Tesoro",
+    body: "Según un informe del CEPA, 15 de las 24 obras iniciadas con el Fondo Fiduciario de Infraestructura Hídrica fueron suspendidas o canceladas: 13 con convenios rescindidos y 2 suspendidas. Al 1 de junio el fondo acumulaba unos $340.000 millones, y el 85,5% estaba invertido en Letras del Tesoro. Los pagos de obras representaron el 12% de los ingresos del fondo en 2024, el 22% en 2025 y el 39% en los primeros cinco meses de 2026.",
+    sources: [
+      {
+        t: "Tiempo Argentino — Mientras el Litoral se inunda, Milei mantiene paralizadas 15 obras hídricas",
+        u: "https://www.tiempoar.com.ar/ta_article/mientras-el-litoral-se-inunda-milei-mantiene-paralizadas-15-obras-hidricas-y-destino-fondos-a-financiar-al-tesoro"
+      },
+      {
+        t: "LM Diario — Inundaciones en 7 provincias: 15 obras hídricas paralizadas desde 2024",
+        u: "https://lmdiario.com.ar/contenido/537283/inundaciones-en-7-provincias-15-obras-hidricas-fueron-paralizadas-por-el-gobiern"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "libra",
+    title: "$LIBRA: la oposición amplió el pedido de juicio político tras las declaraciones de Milei",
+    body: "Después de la entrevista en la que el Presidente dijo “Yo me comprometí a hacer un posteo y lo hice”, el diputado Esteban Paulón (Provincias Unidas) amplió el pedido de juicio político que había presentado en 2025. Maximiliano Ferraro y Mónica Frade, de la Coalición Cívica, pidieron a la Procuraduría de Investigaciones Administrativas que sume esos dichos como prueba. Paulón rechazó que se trate de “un intento de golpe”.",
+    flag: "La ampliación no abre por sí sola el juicio político. La comisión tiene mayoría oficialista y aliada, y acusar requiere dos tercios de los presentes; Milei sostiene que no hubo ningún delito.",
+    sources: [
+      {
+        t: "El Día — Amplían dos pedidos de juicio político por $Libra",
+        u: "https://www.eldia.com/politica-y-economia/amplian-dos-pedidos-de-juicio-politico-por-libra-politica-y-economia_1798519680"
+      },
+      {
+        t: "Infobae — La oposición ampliará el pedido de juicio político",
+        u: "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/"
+      },
+      {
+        t: "El Argentino — Paulón formalizó la ampliación del juicio político a Milei",
+        u: "https://elargentino.com.ar/politica/28/12/2026/libra-paulon-formalizo-la-ampliacion-del-juicio-politico-a-milei/"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "elecciones",
+    title: "La confianza en el Gobierno cerró 2026 en su nivel más bajo del año: cayó 21,3% interanual",
+    body: "El Índice de Confianza en el Gobierno de la Universidad Di Tella marcó 1,94 puntos sobre 5 en diciembre, 4,7% menos que en noviembre y 21,3% menos que un año antes. Cayeron los cinco componentes del índice. El promedio del mandato de Milei es de 2,31 puntos, por debajo del 2,41 de Macri y por encima del 1,81 de Alberto Fernández en el mismo tramo.",
+    sources: [
+      {
+        t: "Infobae — La confianza en el Gobierno cerró 2026 en su nivel más bajo",
+        u: "https://www.infobae.com/politica/2026/12/28/la-confianza-en-el-gobierno-cerro-2026-en-su-nivel-mas-bajo-cayo-213-con-respecto-al-ano-pasado/"
+      },
+      {
+        t: "Los Andes — Índice de Confianza: el gobierno de Javier Milei cayó 4,7% en diciembre",
+        u: "https://www.losandes.com.ar/politica/indice-confianza-el-gobierno-javier-milei-cayo-47-diciembre-n6019459"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "27 de diciembre de 2026",
+    sort: "2026-12-27",
+    cat: "seguridad",
+    title: "Despidieron a 13 técnicos del Centro Nacional de Ciberseguridad y quedaron tres personas",
+    body: "Según publicó Página/12, el Gobierno despidió a 13 técnicos del Centro Nacional de Ciberseguridad, organismo que conduce el equipo nacional de respuesta a incidentes (CERT.ar). De 21 personas quedaron tres, con tareas administrativas, después de cinco bajas previas desde el 20 de octubre.",
+    flag: "La información proviene de Página/12, reproducida por otros medios. No encontramos una respuesta oficial del Gobierno.",
+    sources: [
+      {
+        t: "Análisis Digital — El Centro Nacional de Ciberseguridad vaciado y sin rumbo",
+        u: "https://www.analisisdigital.com.ar/nacionales/2026/12/27/el-centro-nacional-de-ciberseguridad-vaciado-y-sin-rumbo-desmantelan-la-seguridad-informatica-del-estado"
+      },
+      {
+        t: "Qué Pasa Salta — Gobierno despidió a 13 técnicos del Centro Nacional de Ciberseguridad",
+        u: "https://www.quepasasalta.com.ar/politica/2026/12/27/gobierno-despidio-a-13-tecnicos-del-centro-nacional-de-ciberseguridad-397292.html"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "economia",
+    title: "El consumo masivo cayó 6,7% en octubre-noviembre y los kioscos fueron los más golpeados",
+    body: "La consultora NielsenIQ midió una caída interanual de 6,7% en el volumen de ventas en el bimestre octubre-noviembre, y de 2,3% en los primeros once meses de 2026. Los kioscos y minimercados encabezaron la baja, con 11,5%, seguidos por los comercios tradicionales, con 10,9%. Otra consultora, Scentia, registró para noviembre una suba de 1,8% y una caída acumulada de 1,9%.",
+    sources: [
+      {
+        t: "Infobae — El consumo masivo siguió en caída: retrocedió 6,7% anual",
+        u: "https://www.infobae.com/economia/2026/12/28/el-consumo-masivo-siguio-en-caida-en-noviembre-retrocedio-67-anual-y-los-kioscos-fueron-los-mas-golpeados/"
+      },
+      {
+        t: "La Nación — El consumo masivo creció en noviembre, pero acumula una caída de 1,9% (Scentia)",
+        u: "https://www.lanacion.com.ar/economia/el-consumo-masivo-crecio-por-segundo-mes-consecutivo-en-noviembre-pero-acumula-una-caida-de-19-en-nid22122026/"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "4 de diciembre de 2026",
+    sort: "2026-12-04",
+    cat: "economia",
+    title: "FMI y OCDE: la Argentina crecerá menos que el mundo en 2026",
+    body: "El FMI proyecta para la Argentina un crecimiento de 2,1% en 2026, contra 3,1% del mundo y 2,3% de América Latina y el Caribe; un año antes esperaba 4%. La OCDE recortó su estimación a 0,8% y la atribuyó a una demanda interna persistentemente débil. En un ranking de 191 economías elaborado por Visual Capitalist con datos del FMI, el país quedó en el puesto 127.",
+    sources: [
+      {
+        t: "La Política Online — El FMI y la OCDE coinciden en que la Argentina crece menos que el resto del mundo",
+        u: "https://www.lapoliticaonline.com/economia/la-ocde-y-el-fmi-coinciden-en-que-la-argentina-de-milei-crece-menos-que-el-resto-del-mundo/"
+      },
+      {
+        t: "Diario Neuquino — Argentina quedó relegada al puesto 127 entre 191 economías",
+        u: "https://diarioneuquino.com.ar/argentina-crecera-por-debajo-del-promedio-mundial-en-2026-y-quedo-relegada-al-puesto-127-entre-191-economias-segun-proyeccion-del-fmi/"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "22 de diciembre de 2026",
+    sort: "2026-12-22",
+    cat: "deuda",
+    title: "La Auditoría cuestionó la fuga de US$86.198 millones de 2016-2019, con Caputo y Sturzenegger en funciones clave",
+    body: "Un informe de la Auditoría General de la Nación estimó en US$86.198 millones la formación neta de activos externos entre 2016 y 2019 y la vinculó con la desregulación cambiaria y la política del Banco Central. También detectó una diferencia de US$5.871 millones entre las subastas de dólares informadas por el BCRA y por Hacienda. Sturzenegger y Caputo presidieron el Banco Central en ese período y hoy son ministros de Milei.",
+    flag: "Es un informe de auditoría, no una sentencia. Según APF, el documento no menciona a ambos por su nombre.",
+    sources: [
+      {
+        t: "APF Digital — Informe de la AGN sobre la fuga de 86 mil millones de dólares",
+        u: "https://www.apfdigital.com.ar/noticias/2026/12/22/483961-contundente-informe-de-la-agn-caputo-y-sturzenegger-fueron-responsables-de-la-fuga-de-86-mil-millones-de-dolares"
+      },
+      {
+        t: "Total News — Caputo y Sturzenegger bajo la lupa de la AGN",
+        u: "https://totalnewsagency.com/2026/12/22/caputo-y-sturzenegger-bajo-la-lupa-de-la-agn-us86-198-millones-en-fuga-de-capitales-y-una-diferencia-contable-sin-aclarar/"
+      },
+      {
+        t: "Diario Democracia — Caputo y Sturzenegger, bajo la lupa",
+        u: "https://diariodemocracia.com/nacionales/349995-caputo-y-sturzenegger-bajo-la-lupa-por-la-fuga-de"
+      }
+    ]
   }
 ];
