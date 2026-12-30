@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mileimiente.com/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -11,6 +11,30 @@
       <image:title>Milei MIENTE</image:title>
       <image:caption>Nada de esto es inventado. Chequeá la fuente.</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/la-industria-volvio-a-caer-en-noviembre-y-quedo-12-por-debajo-de-2023/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/cordoba-el-47-de-las-industrias-esta-peor-que-hace-un-ano-y-el-27/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/la-justicia-inhibio-los-bienes-de-adorni-y-le-prohibio-salir-del-pais/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/libra-casacion-dio-tramite-al-pedido-de-los-damnificados-para-llegar-a/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/en-mar-a-lago-milei-dio-su-mas-ferviente-apoyo-a-las-acciones-de-trump/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/de-us1000-millones-previstos-con-bancos-privados-el-gobierno-consiguio/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://mileimiente.com/n/milei-celebro-el-ataque-de-estados-unidos-a-cuba-condenado-por-la-onu/</loc>
@@ -37,11 +61,23 @@
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
+    <loc>https://mileimiente.com/n/pobreza-en-la-ciudad-de-buenos-aires-subio-a-184-y-alcanza-al-31-de/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/las-ventas-en-supermercados-cayeron-22-y-en-mayoristas-49-interanual/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://mileimiente.com/n/despidieron-a-13-tecnicos-del-centro-nacional-de-ciberseguridad-y/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://mileimiente.com/n/me-comprometi-a-hacer-un-posteo-y-lo-hice-la-frase-de-milei-sobre/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/en-plena-crecida-se-conocio-el-recorte-9-de-las-11-areas-del-instituto/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
@@ -123,6 +159,10 @@
   <url>
     <loc>https://mileimiente.com/n/milei-difundio-una-noticia-falsa-que-lula-prohibio-las-transferencias/</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/clorinda-la-gendarmeria-desalojo-una-protesta-de-inundados-y-vecinos/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mileimiente.com/n/el-desempleo-subio-a-83-el-mas-alto-de-la-gestion-milei/</loc>
@@ -270,6 +310,10 @@
   </url>
   <url>
     <loc>https://mileimiente.com/n/con-un-guino-de-trump-milei-anuncio-sanciones-y-una-base-naval-por/</loc>
+    <lastmod>2026-09-03</lastmod>
+  </url>
+  <url>
+    <loc>https://mileimiente.com/n/en-chile-milei-elogio-el-golpe-de-1973-que-dio-inicio-a-la-dictadura/</loc>
     <lastmod>2026-09-03</lastmod>
   </url>
   <url>

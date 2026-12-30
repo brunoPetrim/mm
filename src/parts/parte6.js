@@ -352,8 +352,9 @@ module.exports = [
     sort: "2026-12-28",
     cat: "exterior",
     title: "Milei celebró el ataque de Estados Unidos a Cuba, condenado por la ONU y varios países",
-    body: "Tras el ataque estadounidense a una instalación militar en La Habana, Milei compartió un mensaje de su asesor Santiago Caputo, que llamaba a destruir el régimen cubano, con una sola palabra: “Excelente”. La Cancillería sostuvo que la Argentina comparte con Estados Unidos el objetivo de un hemisferio seguro, libre y próspero. El secretario general de la ONU, António Guterres, habló de una violación del derecho internacional, y condenaron o rechazaron la acción, entre otros, Brasil, México, Uruguay, China, Rusia y Francia. Colombia respaldó la operación y la Unión Europea pidió contención y diálogo.",
+    body: "Tras el ataque estadounidense a una instalación militar en La Habana, Milei compartió un mensaje de su asesor Santiago Caputo, que llamaba a destruir el régimen cubano, con una sola palabra: “Excelente”. La Cancillería sostuvo que la Argentina comparte con Estados Unidos el objetivo de un hemisferio seguro, libre y próspero. El secretario general de la ONU, António Guterres, habló de una violación del derecho internacional, y condenaron o rechazaron la acción, entre otros, Brasil, México, Uruguay, China, Rusia y Francia. Colombia respaldó la operación y la Unión Europea pidió contención y diálogo. El 29, en el Consejo de Seguridad, solo Colombia y la Argentina respaldaron o justificaron la ofensiva; la sesión terminó sin votar ninguna resolución.",
     sources: [
+      { t: "El Comercio — Una tensa sesión de la ONU deja a Estados Unidos casi solo", u: "https://www.elcomercio.com/actualidad/mundo/estados-unidos-ataque-cuba-rechazo-onu/" },
       {
         t: "La Nación — Milei inició otro viaje exprés a Estados Unidos para alinearse con Trump tras el ataque a Cuba",
         u: "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/"
@@ -374,8 +375,9 @@ module.exports = [
     sort: "2026-12-28",
     cat: "exterior",
     title: "Con el Litoral inundado, Milei voló a Miami para una cena con Trump",
-    body: "La noche del 28 de diciembre Milei salió hacia Palm Beach para la reunión del “Escudo de las Américas” y una cena con Donald Trump en Mar-a-Lago; La Nación estimó el costo del viaje entre US$250.000 y US$300.000. Ese mismo día, el gobernador bonaerense Axel Kicillof envió ayuda a Santa Fe y Chaco, afectadas por las crecidas, y criticó la respuesta nacional. El Gobierno informó un despliegue de más de 2.000 efectivos federales y de las Fuerzas Armadas en Corrientes, Chaco y Formosa.",
+    body: "La noche del 28 de diciembre Milei salió hacia Palm Beach para la reunión del “Escudo de las Américas” y una cena con Donald Trump en Mar-a-Lago; La Nación estimó el costo del viaje entre US$250.000 y US$300.000. Ese mismo día, el gobernador bonaerense Axel Kicillof envió ayuda a Santa Fe y Chaco, afectadas por las crecidas, y criticó la respuesta nacional. El Gobierno informó un despliegue de más de 2.000 efectivos federales y de las Fuerzas Armadas en Corrientes, Chaco y Formosa. Según la Agencia Federal de Emergencias, al 28 de diciembre había 20.359 personas fuera de sus casas en seis provincias.",
     sources: [
+      { t: "Ámbito — Más de 20 mil personas debieron abandonar sus hogares", u: "https://ambito.com/informacion-general/el-avance-del-agua-golpea-al-litoral-mas-20-mil-personas-debieron-abandonar-sus-hogares-n6360649" },
       {
         t: "La Nación — Milei inició otro viaje exprés a Estados Unidos",
         u: "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/"
@@ -396,7 +398,7 @@ module.exports = [
     sort: "2026-12-28",
     cat: "economia",
     title: "Inundaciones: 15 obras hídricas frenadas y el 85,5% del fondo específico invertido en letras del Tesoro",
-    body: "Según un informe del CEPA, 15 de las 24 obras iniciadas con el Fondo Fiduciario de Infraestructura Hídrica fueron suspendidas o canceladas: 13 con convenios rescindidos y 2 suspendidas. Al 1 de junio el fondo acumulaba unos $340.000 millones, y el 85,5% estaba invertido en Letras del Tesoro. Los pagos de obras representaron el 12% de los ingresos del fondo en 2024, el 22% en 2025 y el 39% en los primeros cinco meses de 2026.",
+    body: "Según un informe del CEPA, 15 de las 24 obras iniciadas con el Fondo Fiduciario de Infraestructura Hídrica fueron suspendidas o canceladas: 13 con convenios rescindidos y 2 suspendidas. Al 1 de junio el fondo acumulaba unos $340.000 millones, y el 85,5% estaba invertido en Letras del Tesoro. Los pagos de obras representaron el 12% de los ingresos del fondo en 2024, el 22% en 2025 y el 39% en los primeros cinco meses de 2026. Ninguna de esas 24 obras está en Corrientes ni en Formosa; el intendente de Paso de la Patria estimó que, con las defensas costeras, el área inundada de su localidad habría sido del 15% al 20% en lugar del 80%.",
     sources: [
       {
         t: "Tiempo Argentino — Mientras el Litoral se inunda, Milei mantiene paralizadas 15 obras hídricas",
@@ -524,6 +526,217 @@ module.exports = [
       {
         t: "Diario Democracia — Caputo y Sturzenegger, bajo la lupa",
         u: "https://diariodemocracia.com/nacionales/349995-caputo-y-sturzenegger-bajo-la-lupa-por-la-fuga-de"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "29 de diciembre de 2026",
+    sort: "2026-12-29",
+    cat: "karina",
+    title: "La Justicia inhibió los bienes de Adorni y le prohibió salir del país",
+    body: "El juez en lo penal económico Javier López Biscayart ordenó la inhibición general de bienes del exjefe de Gabinete Manuel Adorni y de su esposa, Bettina Angeletti, y les prohibió salir del país, en la causa por presunta evasión tributaria. También pidió a la DGI que determine qué impuestos no habrían pagado. La fiscal Gabriela Ruiz Morales había planteado sospechas sobre más de US$523.000 sin declarar.",
+    flag: "Son medidas cautelares en una investigación en curso: no hay condena.",
+    sources: [
+      {
+        t: "El Litoral — La Justicia inhibió los bienes de Manuel Adorni y le prohibió salir del país",
+        u: "https://www.ellitoral.com/politica/manueladorni-bettinaangeletti-evasiontributaria-inhibiciondebienes-prohibicion_0_7ayXEKIhsS.html"
+      },
+      {
+        t: "Tiempo Argentino — La Justicia ordenó la inhibición de los bienes de Adorni",
+        u: "https://www.tiempoar.com.ar/ta_article/la-justicia-ordeno-la-inhibicion-de-los-bienes-de-adorni-y-le-prohibio-salir-del-pais"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "29 de diciembre de 2026",
+    sort: "2026-12-29",
+    cat: "libra",
+    title: "$LIBRA: Casación dio trámite al pedido de los damnificados para llegar a la Corte y la Cámara rechazó otro planteo de la PIA",
+    body: "El juez Alejandro Slokar, de la Cámara de Casación, dio curso a los recursos extraordinarios de inversores afectados, que buscan recuperar su rol de querellantes y sumaron como hecho nuevo la frase de Milei “Yo me comprometí a hacer un posteo y lo hice”. Fiscales y defensas deben responder antes de que se decida si el caso pasa a la Corte Suprema. El mismo día, la Sala I de la Cámara Federal rechazó un nuevo intento de la Procuraduría de Investigaciones Administrativas de intervenir en la causa.",
+    flag: "El trámite no reabre la investigación ni revoca los sobreseimientos.",
+    sources: [
+      {
+        t: "El Destape — Casación habilitó un reclamo de damnificados de $LIBRA para llegar a la Corte",
+        u: "http://www.eldestapeweb.com/politica/casacion-habilito-reclamo-damnificados-libra-llegar-corte-20261229172523"
+      },
+      {
+        t: "La Nueva — Rechazaron un nuevo planteo de la PIA para reabrir la investigación",
+        u: "https://lanueva.com/nota/2026-12-29-13-57-0-causa-libra-rechazaron-un-nuevo-planteo-de-la-pia-para-reabrir-la-investigacion"
+      },
+      {
+        t: "Ámbito — Los damnificados buscan llegar a la Corte Suprema",
+        u: "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "29 de diciembre de 2026",
+    sort: "2026-12-29",
+    cat: "exterior",
+    title: "En Mar-a-Lago, Milei dio su “más ferviente apoyo” a las acciones de Trump contra Cuba",
+    body: "En la cumbre del Escudo de las Américas, y a continuación de Trump, Milei calificó al régimen cubano de “dictadura sangrienta y asesina” y respaldó todas las acciones que el presidente estadounidense lleve adelante. Fue su viaje número 21 a Estados Unidos como presidente.",
+    quote: {
+      t: "Quiero manifestar mi apoyo para todas las acciones que lleve adelante el presidente Donald Trump",
+      c: "Javier Milei, Mar-a-Lago, 29 de diciembre de 2026"
+    },
+    sources: [
+      {
+        t: "Los Andes — Milei expresó su “más ferviente apoyo” a la política de Trump contra Cuba",
+        u: "https://www.losandes.com.ar/politica/en-la-cumbre-del-escudo-las-americas-milei-expreso-su-mas-ferviente-apoyo-la-politica-trump-contra-cuba-n6019646"
+      },
+      {
+        t: "Filo.news — Milei expresó “su más ferviente apoyo” al ataque de Trump contra Cuba",
+        u: "https://www.filo.news/noticia/2026/12/30/milei-expreso-su-mas-ferviente-apoyo-al-ataque-de-trump-contra-cuba"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "30 de diciembre de 2026",
+    sort: "2026-12-30",
+    cat: "economia",
+    title: "La industria volvió a caer en noviembre y quedó 12% por debajo de 2023, según la UIA",
+    body: "Según estimaciones preliminares de la Unión Industrial Argentina, la actividad industrial cayó 0,6% desestacionalizado en noviembre y 0,3% interanual. En los primeros once meses de 2026 acumula una baja de 2% y se ubica 12% por debajo de los niveles de 2022 y 2023. La producción automotriz retrocedió 14,7% en el mes, mientras que el acero creció 13,1%.",
+    sources: [
+      {
+        t: "Los Andes — La industria volvió a caer en noviembre y acumula una baja del 2%",
+        u: "https://www.losandes.com.ar/economia/la-industria-volvio-caer-noviembre-y-acumula-una-baja-del-2-los-primeros-11-meses-del-ano-n6019728"
+      },
+      {
+        t: "Rosario Finanzas — Actividad industrial cayó 0,6% en noviembre",
+        u: "https://rosariofinanzas.ar/noticias/actividad-industrial-cayo-0-6-en-noviembre-y-las-expectativas-para-2027-empeoran"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "economia",
+    title: "Pobreza en la Ciudad de Buenos Aires: subió a 18,4% y alcanza al 31% de los chicos",
+    body: "Según el instituto de estadística porteño (Idecba), en el tercer trimestre de 2026 la pobreza alcanzó al 18,4% de la población, unas 565.000 personas, 2,2 puntos más que un año antes. Entre los menores de 18 años llegó al 31%, contra 26,6% en 2025. La indigencia, en cambio, bajó de 5,3% a 4,6%.",
+    sources: [
+      {
+        t: "elDiarioAR — La pobreza en la Ciudad alcanza a más de medio millón de personas",
+        u: "https://www.eldiarioar.com/economia/pobreza-ciudad-alcanza-medio-millon-personas-crece-ninos-ninas_1_13763277.html"
+      },
+      {
+        t: "Noticias Argentinas — La pobreza en CABA subió al 18,4%, aunque bajó la indigencia",
+        u: "https://noticiasargentinas.com/economia/la-pobreza-en-caba-subio-al-18-4--en-el-tercer-trimestre--aunque-bajo-la-indigencia_a6b32ab88d32a7efb3f48497f"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "29 de diciembre de 2026",
+    sort: "2026-12-29",
+    cat: "deuda",
+    title: "De US$1.000 millones previstos con bancos privados, el Gobierno consiguió US$500 millones directos de dos organismos",
+    body: "El Gobierno buscaba US$1.000 millones en créditos de bancos privados con garantías de Fonplata y la CAF. Terminó tomando préstamos directos de US$250 millones de cada organismo, la mitad de lo previsto, antes de un pago a bonistas de unos US$4.500 millones a comienzos de enero.",
+    flag: "El Gobierno no explicó el cambio de estrategia. La lectura de que los bancos privados no quisieron prestar es de los medios citados.",
+    sources: [
+      {
+        t: "El Destape — El Gobierno no logró que bancos privados le otorguen créditos",
+        u: "http://www.eldestapeweb.com/economia/giro-silencioso-economia-antes-vencimiento-enero-dejo-mitad-plan-deuda-20261229164322"
+      },
+      {
+        t: "Agencia NOVA — El financiamiento previsto quedó a la mitad",
+        u: "https://www.agencianova.com/politica/2026/12/29/177228/ni-con-garantias-los-bancos-privados-le-dieron-la-espalda-a-caputo-y-el-financiamiento-previsto-quedo-a-la-mitad/"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "30 de diciembre de 2026",
+    sort: "2026-12-30",
+    cat: "economia",
+    title: "Córdoba: el 47% de las industrias está peor que hace un año y el 27% redujo personal",
+    body: "Según el “Pulso Productivo” del cuarto trimestre de 2026, elaborado por la Unión Industrial de Córdoba y Perspectivas Sociales sobre 171 empresas, el 47% de las industrias está peor que hace un año y el 27% disminuyó su dotación en el último trimestre. Para los próximos 12 meses, el 29% confía en crecer, el 39% espera mantener la actividad y el 32% prevé una caída.",
+    sources: [
+      {
+        t: "Examedia (republica La Voz) — Casi la mitad de las industrias de Córdoba está peor que hace un año",
+        u: "https://www.examedia.com.ar/portada/post/88523749"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "3 de septiembre de 2026",
+    sort: "2026-09-03",
+    cat: "ddhh",
+    title: "En Chile, Milei elogió el golpe de 1973 que dio inicio a la dictadura de Pinochet",
+    body: "Al abrir el V Encuentro Regional del Foro Madrid, en Santiago, Milei reivindicó el derrocamiento de Salvador Allende en 1973 y sostuvo que después Chile vivió décadas de estabilidad y crecimiento. El golpe encabezado por Augusto Pinochet abrió una dictadura de más de 17 años.",
+    quote: {
+      t: "Tras el derrocamiento del comunista Allende, Chile entró en un período de estabilidad y crecimiento que se extendió por más de 40 años",
+      c: "Javier Milei, Foro Madrid, Santiago de Chile, 3 de septiembre de 2026"
+    },
+    sources: [
+      {
+        t: "elDiarioAR — Milei elogió en Chile la dictadura de Pinochet",
+        u: "https://www.eldiarioar.com/politica/milei-elogio-chile-dictadura-pinochet-e-insistio-sufrio-2025-golpe_1_13485635.html"
+      },
+      {
+        t: "La Arena — Milei elogió el golpe de Pinochet que asesinó a Allende",
+        u: "https://www.laarena.com.ar/el-pais/milei-elogio-el-golpe-de-pinochet-que-asesino-a-allende-202694040"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "24 de diciembre de 2026",
+    sort: "2026-12-24",
+    cat: "economia",
+    title: "En plena crecida, se conoció el recorte: 9 de las 11 áreas del Instituto Nacional del Agua eliminadas",
+    body: "El decreto 1515/2026, publicado el 22 de diciembre, eliminó nueve de las once áreas de gestión del Instituto Nacional del Agua, organismo que estudia las crecidas de los ríos, como parte de una reestructuración del Ministerio de Economía. Según las fuentes, el instituto tenía unos 330 trabajadores y hoy son menos de 200.",
+    flag: "El decreto no dispone despidos; las estructuras de nivel inferior siguen vigentes hasta que termine la reorganización.",
+    sources: [
+      {
+        t: "Pausa — Milei eliminó nueve de las 11 áreas de gestión del Instituto Nacional del Agua",
+        u: "https://www.pausa.com.ar/2026/12/en-plena-emergencia-por-las-inundaciones-milei-elimino-nueve-de-las-11-areas-de-gestion-del-instituto-nacional-del-agua/"
+      },
+      {
+        t: "Agencia UNQ — El gobierno desmanteló al organismo que estudia la crecida de los ríos",
+        u: "https://agencia.unq.edu.ar/?p=40997"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "28 de diciembre de 2026",
+    sort: "2026-12-28",
+    cat: "economia",
+    title: "Las ventas en supermercados cayeron 2,2% y en mayoristas 4,9% interanual en octubre",
+    body: "Según el INDEC, las ventas a precios constantes en octubre bajaron 2,2% interanual en supermercados y 4,9% en autoservicios mayoristas, con caídas acumuladas de 2,8% y 2,7% en diez meses. Frente a septiembre, los supermercados subieron 0,6% y los mayoristas bajaron 0,7%. El empleo se redujo 3,5% y 5,5% interanual, respectivamente.",
+    sources: [
+      {
+        t: "Elonce — Supermercados y mayoristas: las ventas cayeron 2,2% y 4,9%",
+        u: "https://www.elonce.com/economia/supermercados-y-mayoristas-las-ventas-cayeron-2-2-y-4-9-y-el-empleo-3-5-y-5-5.htm"
+      },
+      {
+        t: "Rosario3 — Supermercados y mayoristas volvieron a caer",
+        u: "https://www.rosario3.com/-economia-negocios-agro-/consumo-supermercados-y-mayoristas-volvieron-a-caer-y-los-shoppings-mostraron-una-recuperacion-20261228-0068.html"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "19 de diciembre de 2026",
+    sort: "2026-12-19",
+    cat: "seguridad",
+    title: "Clorinda: la Gendarmería desalojó una protesta de inundados y vecinos denunciaron balas de goma",
+    body: "Vecinos inundados de Clorinda, Formosa, cortaron el acceso al puente internacional San Ignacio de Loyola para pedir escuelas u otros lugares donde refugiarse. La Gendarmería Nacional intervino para liberar el paso; vecinos denunciaron disparos con balas de goma y heridos, y al menos una persona fue detenida.",
+    flag: "Las balas de goma y el número de heridos surgen de testimonios de vecinos. No encontramos una versión oficial ni datos de que la orden viniera del Gobierno nacional.",
+    sources: [
+      {
+        t: "Radio Más — Vecinos denunciaron que Gendarmería les disparó balas de goma",
+        u: "https://radiomas.ar/clorinda-vecinos-que-reclamaban-ayuda-por-las-inundaciones-denunciaron-que-gendarmeria-les-disparo-balas-de-goma/"
+      },
+      {
+        t: "Prensa Obrera — Reprimen a los evacuados de Clorinda",
+        u: "https://prensaobrera.com/sociedad/reprimen-a-los-evacuados-de-clorinda-mientras-avanza-la-inundacion-por-formosa"
       }
     ]
   }
