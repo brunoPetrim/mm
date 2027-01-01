@@ -11,8 +11,8 @@ const { CATS, ITEMS } = require("./timeline-data.js");
 
 const ROOT = path.join(__dirname, "..");
 const SITE = "https://mileimiente.com";   // <= dominio canónico
-const UPDATED = "2026-12-30";
-const UPDATED_LABEL = "30 de diciembre de 2026";
+const UPDATED = "2027-01-01";
+const UPDATED_LABEL = "1 de enero de 2027";
 
 /* ---------- helpers ---------- */
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();

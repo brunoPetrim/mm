@@ -398,7 +398,8 @@ module.exports = [
     sort: "2026-12-28",
     cat: "economia",
     title: "Inundaciones: 15 obras hídricas frenadas y el 85,5% del fondo específico invertido en letras del Tesoro",
-    body: "Según un informe del CEPA, 15 de las 24 obras iniciadas con el Fondo Fiduciario de Infraestructura Hídrica fueron suspendidas o canceladas: 13 con convenios rescindidos y 2 suspendidas. Al 1 de junio el fondo acumulaba unos $340.000 millones, y el 85,5% estaba invertido en Letras del Tesoro. Los pagos de obras representaron el 12% de los ingresos del fondo en 2024, el 22% en 2025 y el 39% en los primeros cinco meses de 2026. Ninguna de esas 24 obras está en Corrientes ni en Formosa; el intendente de Paso de la Patria estimó que, con las defensas costeras, el área inundada de su localidad habría sido del 15% al 20% en lugar del 80%.",
+    body: "Según un informe del CEPA, 15 de las 24 obras iniciadas con el Fondo Fiduciario de Infraestructura Hídrica fueron suspendidas o canceladas: 13 con convenios rescindidos y 2 suspendidas. Al 1 de junio el fondo acumulaba unos $340.000 millones, y el 85,5% estaba invertido en Letras del Tesoro. Los pagos de obras representaron el 12% de los ingresos del fondo en 2024, el 22% en 2025 y el 39% en los primeros cinco meses de 2026. El gasto del fondo pasó de unos $596.000 millones en 2023 a $41.000 millones en 2024 y $52.000 millones en 2025, según la Fundación para el Desarrollo Humano citada por Perfil. Ninguna de esas 24 obras está en Corrientes ni en Formosa; el intendente de Paso de la Patria estimó que, con las defensas costeras, el área inundada de su localidad habría sido del 15% al 20% en lugar del 80%.",
+    flag: "La caída del gasto supera el 90%. Las notas no detallan la base de precios de esos montos; El Monterizo señala que la caída es en términos reales.",
     sources: [
       {
         t: "Tiempo Argentino — Mientras el Litoral se inunda, Milei mantiene paralizadas 15 obras hídricas",
@@ -407,6 +408,14 @@ module.exports = [
       {
         t: "LM Diario — Inundaciones en 7 provincias: 15 obras hídricas paralizadas desde 2024",
         u: "https://lmdiario.com.ar/contenido/537283/inundaciones-en-7-provincias-15-obras-hidricas-fueron-paralizadas-por-el-gobiern"
+      },
+      {
+        t: "Perfil — En medio de las inundaciones, el Gobierno destinó el 90% del Fondo Hídrico a inversiones financieras",
+        u: "https://www.perfil.com/economia/en-medio-de-las-inundaciones-el-gobierno-destino-el-90-del-fondo-hidrico-a-inversiones-financieras-para-sostener-el-superavit-aMgYP1C7Bxpt"
+      },
+      {
+        t: "El Monterizo — Hay plata para las inundaciones, pero está quieta en un cajón del Tesoro",
+        u: "https://elmonterizo.com/hay-plata-para-las-inundaciones-pero-esta-quieta-en-un-cajon-del-tesoro"
       }
     ]
   },
@@ -737,6 +746,115 @@ module.exports = [
       {
         t: "Prensa Obrera — Reprimen a los evacuados de Clorinda",
         u: "https://prensaobrera.com/sociedad/reprimen-a-los-evacuados-de-clorinda-mientras-avanza-la-inundacion-por-formosa"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "30 de diciembre de 2026",
+    sort: "2026-12-30",
+    cat: "justicia",
+    title: "Inundaciones: un amparo denuncia que $258.000 millones del Fondo Hídrico estaban puestos en Letras del Tesoro",
+    body: "El diputado provincial entrerriano Juan José Bahillo (PJ), la intendenta de Victoria, Isa Castagnino, y otras dos personas presentaron un amparo colectivo contra el Ministerio de Economía ante la Justicia Federal de Gualeguaychú. Según la presentación, con datos que Economía envió al Congreso, al 6 de abril de 2026 el Fondo Hídrico tenía $258.000 millones invertidos en Letras del Tesoro y $34.922 millones en cuentas a la vista. Los demandantes sostienen que la norma del fondo permite plazos fijos en bancos oficiales, pero no esas Letras, y piden frenar nuevas colocaciones.",
+    flag: "Es una denuncia sin resolución. El juez dio por promovida la acción pero no resolvió el reclamo; las cifras son de abril y no encontramos respuesta del Gobierno.",
+    sources: [
+      {
+        t: "La Nación — Un exsecretario de Agricultura presentó un amparo por el manejo del Fondo Hídrico",
+        u: "https://www.lanacion.com.ar/economia/campo/inundaciones-un-exsecretario-de-agricultura-presento-un-amparo-por-el-manejo-del-fondo-hidrico-nid30122026/"
+      },
+      {
+        t: "Ámbito — La Justicia recibe un amparo contra Economía por el destino del Fondo Hídrico",
+        u: "https://www.ambito.com/politica/inundaciones-rios-la-justicia-recibe-un-amparo-contra-economia-el-destino-del-fondo-hidrico-n6360981"
+      },
+      {
+        t: "El Destape — Fondo Hídrico: denuncian que Milei invirtió $258.000 millones en Letras del Tesoro",
+        u: "http://www.eldestapeweb.com/economia/fondo-hidrico-denuncian-milei-invirtio-258-000-millones-letras-tesoro-20261230152650"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "30 de diciembre de 2026",
+    sort: "2026-12-30",
+    cat: "economia",
+    title: "Combustibles: 2026 acumula la venta más baja desde 2021, pese a un repunte en noviembre",
+    body: "Según datos de la Secretaría de Energía procesados por la consultora Politikon Chaco, entre enero y noviembre se vendieron 15,23 millones de metros cúbicos de combustibles, un 1,2% menos que en el mismo período de 2025 y el menor volumen para ese tramo desde 2021. En noviembre las ventas subieron 1,7% interanual, aunque cayeron 2,5% frente a octubre. En ese mes las naftas bajaron 1,9% interanual y el gasoil subió 6,5%.",
+    sources: [
+      {
+        t: "ADNSUR — Los combustibles cierran 2026 con el menor consumo desde 2021",
+        u: "https://www.adnsur.com.ar/economia/la-nafta-super-cayo-3-2---y-el-gasoil-subio-6-5----los-combustibles-cierran-2026-con-el-menor-consumo-desde-2021_a6b34d0758a1e9ce9eb7f01a8"
+      },
+      {
+        t: "Informe Digital (Examedia) — La venta de combustibles repuntó en noviembre, pero registra su peor año desde 2021",
+        u: "https://www.examedia.com.ar/portada/post/88519804"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "30 de diciembre de 2026",
+    sort: "2026-12-30",
+    cat: "economia",
+    title: "Autos: las ventas de 0 km cayeron 10,2% en 2026, pese al repunte de diciembre",
+    body: "Según ACARA, la asociación de concesionarias, 2026 cerró con 549.716 vehículos patentados, un 10,2% menos que los 612.288 de 2025. En diciembre se patentaron 28.467 unidades, un 18,2% más que un año antes, aunque un 27,5% menos que en noviembre. Las principales marcas esperaban vender entre 660.000 y 700.000 unidades en el año, según iProfesional.",
+    sources: [
+      {
+        t: "Infobae — Las ventas de autos 0 km repuntaron fuerte en diciembre, pero cerraron el año 10% por debajo de 2025",
+        u: "https://www.infobae.com/economia/2026/12/30/las-ventas-de-autos-0-km-repuntaron-fuerte-en-diciembre-pero-cerraron-el-ano-10-por-debajo-de-2025/"
+      },
+      {
+        t: "Los Andes — La venta de vehículos cerró 2026 con una caída del 10,2%",
+        u: "https://www.losandes.com.ar/economia/la-venta-vehiculos-cerro-2026-una-caida-del-102-los-modelos-mas-elegidos-n6019787"
+      },
+      {
+        t: "iProfesional — Se vendieron 550.000 autos, 10% menos que en 2025",
+        u: "https://www.iprofesional.com/autos/473833-se-vendieron-550000-autos-10-por-ciento-menos-que-en-2025-y-20-por-ciento-debajo-de-proyectado-por-marcas"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "29 de diciembre de 2026",
+    sort: "2026-12-29",
+    cat: "exterior",
+    title: "“Este es nuestro patio trasero”: la frase del jefe de gabinete de Trump en la cumbre a la que asistió Milei",
+    body: "En la cumbre del Escudo de las Américas, en Mar-a-Lago, Stephen Miller, jefe de gabinete de la Casa Blanca, habló después de Trump y definió a la región como el “patio trasero” de su país, ante Milei y otros mandatarios. Milei, que participó del encuentro, no lo objetó en público. El canciller Pablo Quirno respondió después que Miller se refería a todo el hemisferio occidental, incluidos los presentes, y no solo a América Latina. El excanciller Felipe Solá sostuvo que la expresión significa imperialismo desde hace décadas.",
+    quote: {
+      t: "Este es nuestro barrio, este es nuestro patio trasero, esta es nuestra región, aquí es donde vivimos.",
+      c: "Stephen Miller, jefe de gabinete de la Casa Blanca, Mar-a-Lago, 29 de diciembre de 2026 (traducción del inglés)"
+    },
+    flag: "La frase no es de Trump ni de Milei. La dijo Miller; la Cancillería argentina rechaza que aludiera solo a América Latina.",
+    sources: [
+      {
+        t: "Buenos Aires Herald — Argentine Foreign Minister defends Stephen Miller after ‘backyard’ remark",
+        u: "https://buenosairesherald.com/world/international-relations/argentine-foreign-minister-defends-stephen-miller-after-backyard-remark"
+      },
+      {
+        t: "elDiarioAR — Ante el silencio de Milei, un funcionario de Trump definió a América Latina como el “patio trasero” de Estados Unidos",
+        u: "https://www.eldiarioar.com/mundo/silencio-milei-funcionario-trump-definio-america-latina-patio-trasero-estados-unidos_1_13767092.html"
+      },
+      {
+        t: "Perfil — El jefe de Gabinete de la Casa Blanca se refirió a América latina como “nuestro patio trasero” frente a Milei",
+        u: "https://www.perfil.com/politica/el-jefe-de-gabinete-de-la-casa-blanca-se-refirio-a-america-latina-como-nuestro-patio-trasero-aD24P7M2WQDR"
+      }
+    ]
+  },
+  {
+    year: 2026,
+    date: "30 de diciembre de 2026",
+    sort: "2026-12-30",
+    cat: "exterior",
+    title: "Trump puso un arancel al cobre refinado y no exceptuó a la Argentina",
+    body: "Estados Unidos impuso un arancel del 15% al cobre refinado desde el 1 de enero de 2027, que subirá al 30% en 2028, sin exceptuar a ningún país. Quedan afuera el mineral y el concentrado, que es lo que prevé exportar la mayoría de los proyectos argentinos, pero alcanza a los cátodos que planean producir algunos de ellos. En el primer semestre de 2026 la Argentina exportó cobre por US$33,4 millones. Según una fuente oficial citada por La Nación, el Gobierno estima que el impacto inmediato será mínimo.",
+    flag: "Es una medida general, no dirigida contra la Argentina. La Casa Blanca puede modificarla para países que cierren acuerdos comerciales antes de 2028.",
+    sources: [
+      {
+        t: "La Nación — Sorprende Trump con una medida que afecta a uno de los negocios estrella de la Argentina en los próximos años",
+        u: "https://www.lanacion.com.ar/economia/sorprende-trump-con-una-medida-que-afecta-a-uno-de-los-negocios-estrella-de-la-argentina-en-los-nid31122026/"
+      },
+      {
+        t: "Rio Times — US Copper Tariff Could Hit Argentina's Planned Mines",
+        u: "https://www.riotimesonline.com/us-copper-tariff-tests-argentina-plans/"
       }
     ]
   }
